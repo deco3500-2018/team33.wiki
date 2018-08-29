@@ -39,35 +39,10 @@ Team: Introduce the members of the team. Each team member should reflect on thei
 | Name  | Degree | Strengths  | Weaknesses |
 | ------------- | ------------- | ------------- | ------------- |
 |Jack CHEN  | Bachelor of IT | Back end coding with Java and C#.  Learning developer tools and game development. Through the project, I hope to improve in my coding skills and become more familiar with game development tools such as Unity.    | UX UI design, aesthetics. Through this project, I hope to gain appreciation for front end design and aesthetics. This includes various aspects of design (colour palettes etc.) |
-| Name  | Degree | Strengths  | Weaknesses |
+| Long Hin Lai  |Bachelor of IT | UX/UI design, Website coding. Front end design and coding.  |Advanced backend coding. Through this project I hope to improve my backend coding with working on the VR game. |
+| Chung Ka Wang Kelvin  |Bachelor of IT | UI/UX design, website coding, front end coding  | Backend coding and graphic design. Through this project I hope to improve my backend coding and the graphic design. |
+|  Hernan Isaac Ocana Flores  | Bachelor of IT | Previous experience on Graphic Design, UX/UI, web development and mobile applications C#, SQL, Unity3D. Would be Utilizing these skills through the development of a user centered design form on VR tailoring the experience to the targeted audiences. | Weaknesses |
 
-Team Member #1
-Name: 
-Degree: Bachelor of IT
-Strengths: Back end coding with Java and C#.  Learning developer tools and game development. Through the project, I hope to improve in my coding skills and become more familiar with game development tools such as Unity.  
-Weaknesses: UX UI design, aesthetics. Through this project, I hope to gain appreciation for front end design and aesthetics. This includes various aspects of design (colour palettes etc.)
-
-
-Team Member #2
-Name: Long Hin Lai
-Degree: Bachelor of IT
-Strengths: UX/UI design, Website coding. Front end design and coding.
-Weaknesses: Advanced backend coding. Through this project I hope to improve my backend coding with working on the VR game.
-
-Team Member #3
-Name: Chung Ka Wang Kelvin
-Degree: Bachelor of IT
-Strengths:  UI/UX design, website coding, front end coding
-Weaknesses: Backend coding and graphic design. Through this project I hope to improve my backend coding and the graphic design.
-
-
-Team Member #4
-Name: Hernan Isaac Ocana Flores (@thegodfatherv)
-Degree: Bachelor of IT
-Strengths:   
-Weaknesses: 
-About:
-Previous experience on Graphic Design, UX/UI, web development and mobile applications C#, SQL, Unity3D. Would be Utilizing these skills through the development of a user centered design form on VR tailoring the experience to the targeted audiences.
 
 
 ## SCORE analysis:
