@@ -36,7 +36,10 @@ Team: Introduce the members of the team. Each team member should reflect on thei
 
 
 ## Team Members:
-
+| Name  | Degree | Strengths  | Weaknesses |
+| ------------- | ------------- | ------------- | ------------- |
+| Name  | Degree | Strengths  | Weaknesses |
+| Name  | Degree | Strengths  | Weaknesses |
 
 Team Member #1
 Name: Jack CHEN
