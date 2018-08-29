@@ -38,11 +38,11 @@ Team: Introduce the members of the team. Each team member should reflect on thei
 ## Team Members:
 | Name  | Degree | Strengths  | Weaknesses |
 | ------------- | ------------- | ------------- | ------------- |
-| Name  | Degree | Strengths  | Weaknesses |
+|Jack CHEN  | Bachelor of IT | Back end coding with Java and C#.  Learning developer tools and game development. Through the project, I hope to improve in my coding skills and become more familiar with game development tools such as Unity.    | UX UI design, aesthetics. Through this project, I hope to gain appreciation for front end design and aesthetics. This includes various aspects of design (colour palettes etc.) |
 | Name  | Degree | Strengths  | Weaknesses |
 
 Team Member #1
-Name: Jack CHEN
+Name: 
 Degree: Bachelor of IT
 Strengths: Back end coding with Java and C#.  Learning developer tools and game development. Through the project, I hope to improve in my coding skills and become more familiar with game development tools such as Unity.  
 Weaknesses: UX UI design, aesthetics. Through this project, I hope to gain appreciation for front end design and aesthetics. This includes various aspects of design (colour palettes etc.)
