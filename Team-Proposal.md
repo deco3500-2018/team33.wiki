@@ -26,7 +26,7 @@ https://www.acsa.asn.au/getattachment/Publications-Submissions/Social-Isolation-
 
 ## Plan of Work: 
 ||||
-|---|---|---|
+| ------------- | ------------- | ------------- |
 ||||
 ||||
 ||||
