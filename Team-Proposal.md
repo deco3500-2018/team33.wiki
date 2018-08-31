@@ -25,14 +25,13 @@ https://www.acsa.asn.au/getattachment/Publications-Submissions/Social-Isolation-
 
 
 ## Plan of Work: 
-(Identify and describe the work to be done in order to achieve the project aims. This description should break the project into phases and should identify and describe the methods and approaches to be used for each. Draw upon the domain research work to identify suitable methods for further investigations & evaluations.)
- A possible breakdown for phases might be:
- ● Initial Requirements & Design (Week 8)
- ● Prototype & Evaluation (Week 10)
- ● Iteration & Evaluation (Week 11 & 12) 
- ● Final Prototype (Week 13)
-
-Team: Introduce the members of the team. Each team member should reflect on their strengths and weaknesses and describe what they hope to achieve through working on the project. It is not necessary here to list out skills & capabilities; rather each team member should be considering their aspirations & goals for their learning through the project. It is important to note that a team member’s strengths should not necessarily define their role or duties. This project is a learning opportunity and duties in the team should be assigned on that basis, not on the existing strengths of each person. Every member of the team is expected to contribute to the implementation and development of the prototype. 
+||||
+|---|---|---|
+||||
+||||
+||||
+||||
+||||
 
 
 ## Team Members:
