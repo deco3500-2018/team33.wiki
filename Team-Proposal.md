@@ -25,13 +25,13 @@ https://www.acsa.asn.au/getattachment/Publications-Submissions/Social-Isolation-
 
 
 ## Plan of Work: 
-||||
+|Phases|Description|Period|
 | ------------- | ------------- | ------------- |
-||||
-||||
-||||
-||||
-||||
+|Initial Requirement |In this period our team is going to do research on the topic and decide what we are going to do. We will also work on the requirement of our product.|27/Aug-9/Sep|
+|Initial Design|In this period our team will start designing the product.|10/Sep-16/Sep|
+|Prototype & Evaluation|In this period our team will build our first prototype and do evaluation by user testing with our target user.|17/Sep-7/Oct|
+|Iteration & Evaluation|In this period our team will iterate on the design of our prototype and evaluate it once a week.|8/Oct-21/Oct|
+|Final Prototype|In this period our team will submit the final prototype and do the showcase in class|22/Oct-26/Oct|
 
 
 ## Team Members:
