@@ -2,22 +2,27 @@
 
 ## Introduction
 
-Thea authors of this project aim to understand the levels of social isolation on audiences that are over 50 years old, the causes for this isolation, the effects of it, and existing solutions to this problems. The project will deep into commonly perceptions of elderly and will look onto technology acceptance ratios for different technologies. This will allow the team to have a clear understanding of the problem,  therefore, create a solution that alleviate exclusion and encourage inclusion. By the end of the semester, the team will achieve a high fidelity functional prototype that will serve elderly's needs.   
+The social isolation problem on the elderly has raised more and more concerns from the public. Specially considering  Canada and Australia seems to have an aging population had encourage further investigation into the field of elderly, technology and social isolation problems. Many reasons exists that cause social isolation, if the problem of social isolation remain unsolved will bring negative impact to the elderly. Our team aims to understand the levels of social isolation on audiences that are over 45 years old as the primary stakeholders, the causes for this isolation, the effects of it, and existing solutions to this problems.  Therefore, the focus of this project would be aimed to alleviate socio demographic risks on people aged 45 years and older as elderly who suffers social isolation. The project will look at social isolation within the elderly community in depth with different approaches and methods, such as interviews or questionnaires. Before the project launches, the team had assumed that the social isolation causes low self-esteem. Furthermore, the team will also look into technology acceptance ratios for different technologies for the targeted audience. This will allow the team to have a clear understanding of the problem,  therefore, create a solution that alleviate one of the factors of exclusion. In order to have a clearer direction to the aim, the team will create a mental model focusing on the social activity. By the end of the semester, the team will achieve a high fidelity functional prototype that will serve elderly's social needs. 
+
 
 
 ## Domain/Problem Space:
 
-Social isolation is a state of complete or near-complete lack of contact between an individual and society. It differs from loneliness, which reflects a temporary lack of contact with other humans. Whilst this state exists in many communities, it is increasing in prevalence within the elderly community. Factors that are found to lead to social isolation within the elderly community are:
-Socio-demographic risks (not being married, not having children etc.)
-Health status risks (Alzheimer’s disease and dementia, obesity, increased vascular resistance etc.)
-Life event risks (Experience of loss of a loved one)
-(Gierveld, J. D., 2016)
-Research suggests that this state leads to negative impacts. This includes cognitive impairments and bodily function decline (S. Shapiro, 2018). Furthermore,  intuitively, research also shows that health status, health-related quality of life (HRQL) is negatively correlated to social isolation in elderly (A. Hawton, 2018). We aim to explore further into how social isolation impacts the elderly as well as how certain interventions may alleviate the prevalence of this state within the elderly community.
+Social isolation is a state of complete or near-complete lack of contact between an individual and society. It differs from loneliness, which reflects a temporary lack of contact with other humans (Hanratty, 2012). Whilst this state exists in many communities, studies show that it increasing in prevalence within the elderly community. Specifically, community studies conducted in the UK reported rates of severe loneliness among adults aged over 65 are over 15%, while at any one given time up to 32% of individuals aged over 55 feel lonely and socially isolated (Valtorta, 2012).
 
-References: 
-S. Shapiro, "Social isolation in the elderly", InnovAiT: Education and inspiration for general practice, vol. 10, no. 2, pp. 121-122, 2016. Available at: http://journals.sagepub.com.ezproxy.library.uq.edu.au/doi/pdf/10.1177/17557380166 75377  
-A. Hawton, C. Green, A. Dickens, S. Richards, R. Taylor, R. Edwards, C. Greaves and J. Campbell, "The impact of social isolation on the health status and healthrelated quality of life of older people", Quality of Life Research, vol. 20, no. 1, pp. 57- 67, 2010. Available at: https://link-springercom.ezproxy.library.uq.edu.au/article/10.1007/s11136-010-9717-2 
-https://www.acsa.asn.au/getattachment/Publications-Submissions/Social-Isolation-and-Loneliness/1015-Social-Isolation-and-Loneliness-Paper.pdf.aspx?lang=en-AU
+Factors that are found to lead to social isolation within the elderly community are :
+Socio-demographic risks (not being married, not having children etc.) (Gierveld, J. D., 2016)
+Health status risks (Alzheimer’s disease and dementia, obesity, increased vascular resistance etc.) (Gierveld, J. D., 2016)
+Life event risks (Experience of loss of a loved one) (Gierveld, J. D., 2016)
+These factors can be separated into two distinct categories: Subjective isolation factors (low self esteem) and Objective isolation factors (distant from loved ones/loss of loved one). 
+
+Research suggests that the state of social exclusion has several negative impacts. This includes cognitive impairments and bodily function decline (S. Shapiro, 2018). Furthermore,  intuitively, research also shows that negative effects on health status, health-related quality of life (HRQL) is correlated to social isolation in elderly (A. Hawton, 2018). This ultimately leads to further tendency to socially isolate oneself,  a vicious cycle of sorts.
+According to a SENIOR LIVING Blog by Jeff Anderson, existing approaches that combats social isolation include:
+Promoting sense of purpose (encouraging elderly to remain active in their hobbies and interests).
+Encourage religious seniors to maintain attendance at their places of worship (assuming that they have one).
+Give a senior something to take care of.
+Make adaptive technologies available (this includes the newest technology trends).
+Our team aims to focus on the sociological risks which leads to isolation as a ramification. Furthermore, how certain interventions may alleviate the prevalence of this state within the elderly community. Specifically interventions that use new technology as research showed elderly are willing to adapt and use updated technology within their everyday lives  (Klímová, 2017). Research shows use of  new technology can benefit the quality of life of the target audience (elderly people) through methods such as promoting autonomy of older people by facilitating the execution of many routine activities such as shopping or communication (Šimonová, 2017). 
 
 
 ## Design Opportunity / Concept:
@@ -46,9 +51,17 @@ https://www.acsa.asn.au/getattachment/Publications-Submissions/Social-Isolation-
 
 ## SCORE analysis:
 
-Strengths:
-Challenges:
-Options:
-Responses:
+- Strengths:
+- Challenges:
+- Options:
+- Responses:
 
 ## References
+- S. Shapiro, "Social isolation in the elderly", InnovAiT: Education and inspiration for general practice, vol. 10, no. 2, pp. 121-122, 2016. Available at: http://journals.sagepub.com.ezproxy.library.uq.edu.au/doi/pdf/10.1177/17557380166 75377  
+- A. Hawton, C. Green, A. Dickens, S. Richards, R. Taylor, R. Edwards, C. Greaves and J. Campbell, "The impact of social isolation on the health status and health related quality of life of older people", Quality of Life Research, vol. 20, no. 1, pp. 57- 67, 2010. Available at: https://link-springercom.ezproxy.library.uq.edu.au/article/10.1007/s11136-010-9717-2 
+https://www.acsa.asn.au/getattachment/Publications-Submissions/Social-Isolation-and-Loneliness/1015-Social-Isolation-and-Loneliness-Paper.pdf.aspx?lang=en-AU
+- https://www.aplaceformom.com/blog/help-seniors-avoid-social-isolation-8-14-2014/
+- Valtorta, N., & Hanratty, B. (2012). Loneliness, isolation and the health of older adults: do we need a new research agenda? Journal of the Royal Society of Medicine, 105(12), 518–522. http://doi.org/10.1258/jrsm.2012.120128
+- Ivana Šimonová, Blanka Klímová, Petra Poulová & Pavel Pražák (2017) The use of ICT devices by older people with a special focus on their type and respondents’ age: A Czech case study, Educational Gerontology, 43:12, 641-649, DOI: 10.1080/03601277.2017.1386351
+- Simone Pettigrew, Robert Donovan, Duncan Boldy & Robert Newton (2014) Older people's perceived causes of and strategies for dealing with social isolation, Aging & Mental Health, 18:7, 914-920, DOI: 10.1080/13607863.2014.899970 accesible at : https://www.tandfonline.com/doi/pdf/10.1080/13607863.2014.899970?needAccess=true
+
