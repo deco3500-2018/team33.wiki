@@ -1,8 +1,10 @@
-# Effects for the social isolation form factors within the elderly communities
+# Social inclusion through emotional design within the elderly communities
 
 ## Introduction
 
-The social isolation problem on the elderly has raised more and more concerns from the public. Specially considering  Canada and Australia seems to have an aging population had encourage further investigation into the field of elderly, technology and social isolation problems. Many reasons exists that cause social isolation, if the problem of social isolation remain unsolved will bring negative impact to the elderly. Our team aims to understand the levels of social isolation on audiences that are over 45 years old as the primary stakeholders, the causes for this isolation, the effects of it, and existing solutions to this problems.  Therefore, the focus of this project would be aimed to alleviate socio demographic risks on people aged 45 years and older as elderly who suffers social isolation. The project will look at social isolation within the elderly community in depth with different approaches and methods, such as interviews or questionnaires. Before the project launches, the team had assumed that the social isolation causes low self-esteem. Furthermore, the team will also look into technology acceptance ratios for different technologies for the targeted audience. This will allow the team to have a clear understanding of the problem,  therefore, create a solution that alleviate one of the factors of exclusion. In order to have a clearer direction to the aim, the team will create a mental model focusing on the social activity. By the end of the semester, the team will achieve a high fidelity functional prototype that will serve elderly's social needs. 
+
+The social isolation problem on the elderly has raised more and more concerns from the public. Many reasons exists that cause social isolation, if the problem of social isolation remain unsolved will bring negative impact to the elderly. Our team aims to understand the levels of social isolation on audiences that are over 45 years old as the primary stakeholders, the causes for this isolation, the effects of it, and existing solutions to this problems.  Therefore, the focus of this project would be aimed to alleviate socio demographic risks on people aged 45 years and older as elderly who suffers social isolation. The project will look at social isolation within the elderly community in depth with different approaches and methods, such as interviews or questionnaires. Before the project launches, the team had assumed that the social isolation causes low self-esteem. Furthermore, the team will also look into technology acceptance ratios for different technologies for the targeted audience. This will allow the team to have a clear understanding of the problem,  therefore, create a solution that alleviate one of the factors of exclusion. In order to have a clearer direction to the aim, the team will create a mental model focusing on the social activity. By the end of the semester, the team will achieve a high fidelity functional prototype that will serve elderly's social needs. 
+
 
 
 
@@ -30,14 +32,14 @@ Our team aims to focus on the sociological risks which leads to isolation as a r
 
 
 ## Plan of Work: 
-|Phases|Description|Period|
-| ------------- | ------------- | ------------- |
-|Initial Requirement |In this period our team is going to do research on the topic and decide what we are going to do. We will also work on the requirement of our product.|27/Aug-9/Sep|
-|Initial Design|In this period our team will start designing the product.|10/Sep-16/Sep|
-|Prototype & Evaluation|In this period our team will build our first prototype and do evaluation by user testing with our target user.|17/Sep-7/Oct|
-|Iteration & Evaluation|In this period our team will iterate on the design of our prototype and evaluate it once a week.|8/Oct-21/Oct|
-|Final Prototype|In this period our team will submit the final prototype and do the showcase in class|22/Oct-26/Oct|
 
+Phase: Initial Requirement - 27/Aug-9/Sep
+Brief Description:  In this period the team is going to do research on the topic and decide what shall be done. Our team will also work on the requirement of the product.
+![](https://imgur.com/P7LodCQ)
+
+Phase: Initial Design - 10/Sep-16/Sep
+Brief Description:  In this period our team will start designing the product.
+![](https://imgur.com/YiNQ7KK)
 
 ## Team Members:
 | Name  | Degree | Strengths  | Weaknesses |
