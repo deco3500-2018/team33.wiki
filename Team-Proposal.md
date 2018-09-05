@@ -67,6 +67,15 @@ Brief Description:  The team will submit the final prototype and do the showcase
 ## SCORE analysis:
 
 - Strengths:
+Self Managing team. 
+Agile development experience.
+Low conflict risk because familiar with each other on a personal level.
+Access to distributable web platforms such as Wordpress Multisite.
+Programming background (Object oriented languages). Front-end and Back-end.
+User centred design experience.
+Experience with version control systems.
+Intercommunication skills
+
 - Challenges:
 - Options:
 - Responses:
