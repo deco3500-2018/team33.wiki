@@ -39,7 +39,7 @@ Brief Description:  In this period the team is going to do research on the topic
 
 Phase: Initial Design - 10/Sep-16/Sep
 Brief Description:  In this period our team will start designing the product.
-[Imgur](https://i.imgur.com/YiNQ7KK.jpg)
+<blockquote class="imgur-embed-pub" lang="en" data-id="YiNQ7KK"><a href="//imgur.com/YiNQ7KK">View post on imgur.com</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
 
 ## Team Members:
 | Name  | Degree | Strengths  | Weaknesses |
