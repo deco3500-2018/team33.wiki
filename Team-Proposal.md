@@ -35,11 +35,11 @@ Our team aims to focus on the sociological risks which leads to isolation as a r
 
 Phase: Initial Requirement - 27/Aug-9/Sep
 Brief Description:  In this period the team is going to do research on the topic and decide what shall be done. Our team will also work on the requirement of the product.
-![](https://imgur.com/P7LodCQ)
+![](https://i.imgur.com/P7LodCQ.jpg)
 
 Phase: Initial Design - 10/Sep-16/Sep
 Brief Description:  In this period our team will start designing the product.
-<blockquote class="imgur-embed-pub" lang="en" data-id="YiNQ7KK"><a href="//imgur.com/YiNQ7KK">View post on imgur.com</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+![](https://i.imgur.com/YiNQ7KK.jpg)
 
 ## Team Members:
 | Name  | Degree | Strengths  | Weaknesses |
