@@ -41,6 +41,19 @@ Phase: Initial Design - 10/Sep-16/Sep
 Brief Description:  In this period our team will start designing the product.
 ![](https://i.imgur.com/YiNQ7KK.jpg)
 
+Phase:  Prototype & Evaluation - 17/Sep-31/Sep
+Brief Description:  The build of our the first digital prototype and evaluation would be done, as well as the user testing with the assigned target users.
+![](https://i.imgur.com/Dvzyrs7.jpg)
+
+Phase: Iteration & Evaluation - 1/Oct-21/Oct
+Brief Description:  During this time the iterate phase of the design will take place and changes may be made according to previous evaluation.
+![](https://i.imgur.com/xcWgM7Q.jpg)
+
+Final Prototype - 22/Oct-26/Oct 
+Brief Description:  The team will submit the final prototype and do the showcase in class
+![](https://i.imgur.com/rzo6pZo.jpg)
+
+
 ## Team Members:
 | Name  | Degree | Strengths  | Weaknesses |
 | ------------- | ------------- | ------------- | ------------- |
