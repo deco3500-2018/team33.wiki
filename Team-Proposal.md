@@ -69,8 +69,8 @@ Brief Description:  The team will submit the final prototype and do the showcase
 
 ## SCORE analysis:
 
-- Strengths:
-#### Team
+### Strengths:
+##### Team
 Self Managing team. 
 Agile development experience.
 Low conflict risk because familiar with each other on a personal level.
@@ -80,36 +80,36 @@ User centred design experience.
 Experience with version control systems.
 Intercommunication skills
 
-#### Project
+##### Project
 Abundant to research papers.
 Ease of interaction with target audience through Brisbane City Council libraries.
 
 
-- Challenges:
-#### Team
+### Challenges:
+##### Team
 Time management.
 Personal and Professional commitments.
 Physical/Mental health issues.
 
-#### Project
+##### Project
 Hardware restrictions.
 Lack of proficiency with technology chosen.
 Difficulty accessing users for research and testing.
 
-- Options:
-#### Opportunities 
+### Options:
+##### Opportunities 
 Networking opportunities.
 Learning opportunity.
 Opportunity to increase coding/design skills.
 Opportunity to increase interpersonal skills
 	
-#### Risks
+##### Risks
 Target audience do not cooperate with team.
 Working with the elderly (e.g. handicapped etc.).
 Time management problems.
 Mental model does not match conceptual model.
 
-- Responses:
+### Responses:
 The team assumes the response will be positive towards the target audience (elderly) because of existing research showing high level of technology acceptance. Furthermore, since the project aims to benefit the elderly community, the team hopes to achieve the opportunity to be tested. 
 
 
