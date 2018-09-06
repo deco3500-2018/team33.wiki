@@ -3,7 +3,10 @@
 ## Introduction
 
 
-The social isolation problem on the elderly has raised more and more concerns from the public. Many reasons exists that cause social isolation, if the problem of social isolation remain unsolved will bring negative impact to the elderly. Our team aims to understand the levels of social isolation on audiences that are over 45 years old as the primary stakeholders, the causes for this isolation, the effects of it, and existing solutions to this problems.  Therefore, the focus of this project would be aimed to alleviate socio demographic risks on people aged 45 years and older as elderly who suffers social isolation. The project will look at social isolation within the elderly community in depth with different approaches and methods, such as interviews or questionnaires. Before the project launches, the team had assumed that the social isolation causes low self-esteem. Furthermore, the team will also look into technology acceptance ratios for different technologies for the targeted audience. This will allow the team to have a clear understanding of the problem,  therefore, create a solution that alleviate one of the factors of exclusion. In order to have a clearer direction to the aim, the team will create a mental model focusing on the social activity. By the end of the semester, the team will achieve a high fidelity functional prototype that will serve elderly's social needs. 
+The domain/problems space is social isolation and the causes that ultimately lead to this state. There are many reasons behind why social isolation occurs and there are many negative consequences to it. Specifically, our team aims to focus on people that are over 45 years old as the primary stakeholders (target audience), the risks that lead to isolation, the effects of social isolation, and existing solutions alleviate social isolation risks. This will be achieved through different approaches and methods, such as interviews or questionnaires for initial design and TAM and heuristic evaluation for iterated designs. Through initial domain/problem space research, the focal point of this project will be targeted towards alleviated socio-demographic risks (not being married, not having children etc). This was found to be a major factor that lead social isolation within the target audience  Furthermore, the team will also look into technology acceptance ratios for different technologies for the targeted audience. 
+
+The project our team wants to produce is to create an immersive experience for our target audience in order to alleviate the risks of social isolation, namely socio-demographic risks. 
+
 
 
 
@@ -67,6 +70,7 @@ Brief Description:  The team will submit the final prototype and do the showcase
 ## SCORE analysis:
 
 - Strengths:
+####Team
 Self Managing team. 
 Agile development experience.
 Low conflict risk because familiar with each other on a personal level.
@@ -76,9 +80,38 @@ User centred design experience.
 Experience with version control systems.
 Intercommunication skills
 
+####Project
+Abundant to research papers.
+Ease of interaction with target audience through Brisbane City Council libraries.
+
+
 - Challenges:
+####Team
+Time management.
+Personal and Professional commitments.
+Physical/Mental health issues.
+
+####Project
+Hardware restrictions.
+Lack of proficiency with technology chosen.
+Difficulty accessing users for research and testing.
+
 - Options:
+####Opportunities 
+Networking opportunities.
+Learning opportunity.
+Opportunity to increase coding/design skills.
+Opportunity to increase interpersonal skills
+	
+####Risks
+Target audience do not cooperate with team.
+Working with the elderly (e.g. handicapped etc.).
+Time management problems.
+Mental model does not match conceptual model.
+
 - Responses:
+The team assumes the response will be positive towards the target audience (elderly) because of existing research showing high level of technology acceptance. Furthermore, since the project aims to benefit the elderly community, the team hopes to achieve the opportunity to be tested. 
+
 
 ## References
 - S. Shapiro, "Social isolation in the elderly", InnovAiT: Education and inspiration for general practice, vol. 10, no. 2, pp. 121-122, 2016. Available at: http://journals.sagepub.com.ezproxy.library.uq.edu.au/doi/pdf/10.1177/17557380166 75377  
