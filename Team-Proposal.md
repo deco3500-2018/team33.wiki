@@ -16,6 +16,7 @@ Factors that are found to lead to social isolation within the elderly community 
 * Socio-demographic risks (not being married, not having children etc.) (Gierveld, J. D., 2016)
 * Health status risks (Alzheimer’s disease and dementia, obesity, increased vascular resistance etc.) (Gierveld, J. D., 2016)
 * Life event risks (Experience of loss of a loved one) (Gierveld, J. D., 2016)
+
 These factors can be separated into two distinct categories: Subjective isolation factors (low self esteem) and Objective isolation factors (distant from loved ones/loss of loved one). 
 
 Research suggests that the state of social exclusion has several negative impacts. This includes cognitive impairments and bodily function decline (S. Shapiro, 2018). Furthermore,  intuitively, research also shows that negative effects on health status, health-related quality of life (HRQL) is correlated to social isolation in elderly (A. Hawton, 2018). This ultimately leads to further tendency to socially isolate oneself,  a vicious cycle of sorts.
@@ -24,6 +25,7 @@ Promoting sense of purpose (encouraging elderly to remain active in their hobbie
 * Encourage religious seniors to maintain attendance at their places of worship (assuming that they have one).
 * Give a senior something to take care of.
 * Make adaptive technologies available (this includes the newest technology trends).
+
 Our team aims to focus on the sociological risks which leads to isolation as a ramification. Furthermore, how certain interventions may alleviate the prevalence of this state within the elderly community. Specifically interventions that use new technology as research showed elderly are willing to adapt and use updated technology within their everyday lives  (Klímová, 2017). Research shows use of  new technology can benefit the quality of life of the target audience (elderly people) through methods such as promoting autonomy of older people by facilitating the execution of many routine activities such as shopping or communication (Šimonová, 2017). 
 
 
