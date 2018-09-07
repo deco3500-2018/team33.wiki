@@ -120,17 +120,18 @@ Brief Description:  The team will submit the final prototype and do the showcase
 ### Responses:
 * The team assumes the response will be positive towards the target audience (elderly) because of existing research showing high level of technology acceptance. Furthermore, since the project aims to benefit the elderly community, the team hopes to achieve the opportunity to be tested. 
 
-
 ## References
-
-- Ke Chen & Alan Hoi Shou Chan (2014) Gerontechnology acceptance by
+- Chen K. & Chan  A. 2014 Gerontechnology acceptance by
 elderly Hong Kong Chinese: a senior technology acceptance model (STAM), Ergonomics, 57:5,
 635-652, DOI: 10.1080/00140139.2014.895855 retrieved from: https://doi.org/10.1080/00140139.2014.89585
-- S. Shapiro, "Social isolation in the elderly", InnovAiT: Education and inspiration for general practice, vol. 10, no. 2, pp. 121-122, 2016. Available at: http://journals.sagepub.com.ezproxy.library.uq.edu.au/doi/pdf/10.1177/17557380166 75377  
-- A. Hawton, C. Green, A. Dickens, S. Richards, R. Taylor, R. Edwards, C. Greaves and J. Campbell, "The impact of social isolation on the health status and health related quality of life of older people", Quality of Life Research, vol. 20, no. 1, pp. 57- 67, 2010. Available at: https://link-springercom.ezproxy.library.uq.edu.au/article/10.1007/s11136-010-9717-2 
-https://www.acsa.asn.au/getattachment/Publications-Submissions/Social-Isolation-and-Loneliness/1015-Social-Isolation-and-Loneliness-Paper.pdf.aspx?lang=en-AU
-- https://www.aplaceformom.com/blog/help-seniors-avoid-social-isolation-8-14-2014/
+- Hawton, C. Green, A. Dickens, S. Richards, R. Taylor, R. Edwards, C. Greaves and J. Campbell, "The impact of social isolation on the health status and health related quality of life of older people", Quality of Life Research, vol. 20, no. 1, pp. 57- 67, 2010. Available at: https://link-springercom.ezproxy.library.uq.edu.au/article/10.1007/s11136-010-9717-2 https://www.acsa.asn.au/getattachment/Publications-Submissions/Social-Isolation-and-Loneliness/1015-Social-Isolation-and-Loneliness-Paper.pdf.aspx?lang=en-AU
+- Khosravi P. Rezvani A. 2016, The impact of technology on older adults' social isolation,Computer in Human Behaviour, pp 594-603 . Retrieved from: https://www-sciencedirect-com.ezproxy.library.uq.edu.au/science/article/pii/S0747563216304289
+- Pettigrew S, Robert Donovan, Duncan Boldy & Robert Newton (2014) Older people's perceived causes of and strategies for dealing with social isolation, Aging & Mental Health, 18:7, 914-920, DOI: 10.1080/13607863.2014.899970 accesible at : https://www.tandfonline.com/doi/pdf/10.1080/13607863.2014.899970?needAccess=true
+- Shapiro S., "Social isolation in the elderly", InnovAiT: Education and inspiration for general practice, vol. 10, no. 2, pp. 121-122, 2016. Available at: http://journals.sagepub.com.ezproxy.library.uq.edu.au/doi/pdf/10.1177/17557380166 75377  
+- Šimonová I Klímová B, Petra Poulová & Pavel Pražák (2017) The use of ICT devices by older people with a special focus on their type and respondents’ age: A Czech case study, Educational Gerontology, 43:12, 641-649, DOI: 10.1080/03601277.2017.1386351
+- SENIORS BLOG  https://www.aplaceformom.com/blog/help-seniors-avoid-social-isolation-8-14-2014/
+- Wagner N. 2010, Computer use by older adults:A multi-diciplinary revie. Advancing Educational Research on Computer-supported Collaborative Learning (CSCL) through the use of gStudy CSCL Tools . Retrieved from: https://www-sciencedirect-com.ezproxy.library.uq.edu.au/science/article/pii/S0747563210000695
 - Valtorta, N., & Hanratty, B. (2012). Loneliness, isolation and the health of older adults: do we need a new research agenda? Journal of the Royal Society of Medicine, 105(12), 518–522. http://doi.org/10.1258/jrsm.2012.120128
-- Ivana Šimonová, Blanka Klímová, Petra Poulová & Pavel Pražák (2017) The use of ICT devices by older people with a special focus on their type and respondents’ age: A Czech case study, Educational Gerontology, 43:12, 641-649, DOI: 10.1080/03601277.2017.1386351
-- Simone Pettigrew, Robert Donovan, Duncan Boldy & Robert Newton (2014) Older people's perceived causes of and strategies for dealing with social isolation, Aging & Mental Health, 18:7, 914-920, DOI: 10.1080/13607863.2014.899970 accesible at : https://www.tandfonline.com/doi/pdf/10.1080/13607863.2014.899970?needAccess=true
+
+
 
