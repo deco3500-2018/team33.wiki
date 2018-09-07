@@ -49,7 +49,7 @@ Brief Description:  The build of our the first digital prototype and evaluation 
 
 Phase: Iteration & Evaluation - 1/Oct-21/Oct
 Brief Description:  During this time the iterate phase of the design will take place and changes may be made according to previous evaluation.
-![](https://imgur.com/w55bLJh)
+![](https://imgur.com/w55bLJh.jpg)
 
 Final Prototype - 22/Oct-26/Oct 
 Brief Description:  The team will submit the final prototype and do the showcase in class
