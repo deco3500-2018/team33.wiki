@@ -1,2 +1,2 @@
 Welcome to the team33 wiki!
-![](https://ibb.co/kYn2LK)
+![](https://image.ibb.co/gRsDSz/Screenshot_from_2018_09_07_16_14_10.png)
