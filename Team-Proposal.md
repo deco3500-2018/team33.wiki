@@ -2,12 +2,9 @@
 
 ## Introduction
 
-
-The domain/problems space is social isolation and the causes that ultimately lead to this state. There are many reasons behind why social isolation occurs and there are many negative consequences to it. Specifically, our team aims to focus on people that are over 45 years old as the primary stakeholders (target audience), the risks that lead to isolation, the effects of social isolation, and existing solutions alleviate social isolation risks. This will be achieved through different approaches and methods, such as interviews or questionnaires for initial design and TAM and heuristic evaluation for iterated designs. Through initial domain/problem space research, the focal point of this project will be targeted towards alleviated socio-demographic risks (not being married, not having children etc). This was found to be a major factor that lead social isolation within the target audience  Furthermore, the team will also look into technology acceptance ratios for different technologies for the targeted audience. 
+he domain/problems space is social isolation and the causes that ultimately lead to this state. There are many reasons behind why social isolation occurs and there are many negative consequences to it. Specifically, our team aims to focus on people that are over 45 years old as the primary stakeholders (target audience), the risks that lead to isolation, the effects of social isolation, and existing solutions alleviate social isolation risks. This will be achieved through different approaches and methods, such as interviews or questionnaires for initial design and TAM and heuristic evaluation for iterated designs. Through initial domain/problem space research, the focal point of this project will be targeted towards alleviated socio-demographic risks (not being married, not having children etc). This was found to be a major factor that lead social isolation within the target audience  Furthermore, the team will also look into technology acceptance ratios for different technologies for the targeted audience. 
 
 The project our team wants to produce is to create an immersive experience for our target audience in order to alleviate the risks of social isolation, namely socio-demographic risks. 
-
-
 
 
 
@@ -16,17 +13,17 @@ The project our team wants to produce is to create an immersive experience for o
 Social isolation is a state of complete or near-complete lack of contact between an individual and society. It differs from loneliness, which reflects a temporary lack of contact with other humans (Hanratty, 2012). Whilst this state exists in many communities, studies show that it increasing in prevalence within the elderly community. Specifically, community studies conducted in the UK reported rates of severe loneliness among adults aged over 65 are over 15%, while at any one given time up to 32% of individuals aged over 55 feel lonely and socially isolated (Valtorta, 2012).
 
 Factors that are found to lead to social isolation within the elderly community are :
-Socio-demographic risks (not being married, not having children etc.) (Gierveld, J. D., 2016)
-Health status risks (Alzheimer’s disease and dementia, obesity, increased vascular resistance etc.) (Gierveld, J. D., 2016)
-Life event risks (Experience of loss of a loved one) (Gierveld, J. D., 2016)
+* Socio-demographic risks (not being married, not having children etc.) (Gierveld, J. D., 2016)
+* Health status risks (Alzheimer’s disease and dementia, obesity, increased vascular resistance etc.) (Gierveld, J. D., 2016)
+* Life event risks (Experience of loss of a loved one) (Gierveld, J. D., 2016)
 These factors can be separated into two distinct categories: Subjective isolation factors (low self esteem) and Objective isolation factors (distant from loved ones/loss of loved one). 
 
 Research suggests that the state of social exclusion has several negative impacts. This includes cognitive impairments and bodily function decline (S. Shapiro, 2018). Furthermore,  intuitively, research also shows that negative effects on health status, health-related quality of life (HRQL) is correlated to social isolation in elderly (A. Hawton, 2018). This ultimately leads to further tendency to socially isolate oneself,  a vicious cycle of sorts.
 According to a SENIOR LIVING Blog by Jeff Anderson, existing approaches that combats social isolation include:
 Promoting sense of purpose (encouraging elderly to remain active in their hobbies and interests).
-Encourage religious seniors to maintain attendance at their places of worship (assuming that they have one).
-Give a senior something to take care of.
-Make adaptive technologies available (this includes the newest technology trends).
+* Encourage religious seniors to maintain attendance at their places of worship (assuming that they have one).
+* Give a senior something to take care of.
+* Make adaptive technologies available (this includes the newest technology trends).
 Our team aims to focus on the sociological risks which leads to isolation as a ramification. Furthermore, how certain interventions may alleviate the prevalence of this state within the elderly community. Specifically interventions that use new technology as research showed elderly are willing to adapt and use updated technology within their everyday lives  (Klímová, 2017). Research shows use of  new technology can benefit the quality of life of the target audience (elderly people) through methods such as promoting autonomy of older people by facilitating the execution of many routine activities such as shopping or communication (Šimonová, 2017). 
 
 
@@ -63,7 +60,7 @@ Brief Description:  The team will submit the final prototype and do the showcase
 |Jack CHEN  | Bachelor of IT | Back end coding with Java and C#.  Learning developer tools and game development. Through the project, I hope to improve in my coding skills and become more familiar with game development tools such as Unity.    | UX UI design, aesthetics. Through this project, I hope to gain appreciation for front end design and aesthetics. This includes various aspects of design (colour palettes etc.) |
 | Long Hin Lai  |Bachelor of IT | UX/UI design, Website coding. Front end design and coding.  |Advanced backend coding. Through this project I hope to improve my backend coding with working on the VR game. |
 | Chung Ka Wang Kelvin  |Bachelor of IT | UI/UX design, website coding, front end coding  | Backend coding and graphic design. Through this project I hope to improve my backend coding and the graphic design. |
-|  Hernan Isaac Ocana Flores  | Bachelor of IT | Previous experience on Graphic Design, UX/UI, web development and mobile applications C#, SQL, Unity3D. Would be Utilizing these skills through the development of a user centered design form on VR tailoring the experience to the targeted audiences. | Weaknesses |
+|  Hernan Isaac Ocana Flores  | Bachelor of IT | Previous experience on Graphic Design, UX/UI, web development and mobile applications C#, SQL, Unity3D. Would be Utilizing these skills through the development of a user centered design form on VR tailoring the experience to the targeted audiences. | Coding complexity and debugging, inf |
 
 
 
@@ -71,46 +68,46 @@ Brief Description:  The team will submit the final prototype and do the showcase
 
 ### Strengths:
 ##### Team
-Self Managing team. 
-Agile development experience.
-Low conflict risk because familiar with each other on a personal level.
-Access to distributable web platforms such as Wordpress Multisite.
-Programming background (Object oriented languages). Front-end and Back-end.
-User centred design experience.
-Experience with version control systems.
-Intercommunication skills
+* Self Managing team. 
+* Agile development experience.
+* Low conflict risk because familiar with each other on a personal level.
+* Access to distributable web platforms such as Wordpress Multisite.
+* Programming background (Object oriented languages). Front-end and Back-end.
+* User centred design experience.
+* Experience with version control systems.
+* Intercommunication skills
 
 ##### Project
-Abundant to research papers.
-Ease of interaction with target audience through Brisbane City Council libraries.
+* Abundant to research papers.
+* Ease of interaction with target audience through Brisbane City Council libraries.
 
 
 ### Challenges:
 ##### Team
-Time management.
-Personal and Professional commitments.
-Physical/Mental health issues.
+* Time management.
+* Personal and Professional commitments.
+* Physical/Mental health issues.
 
 ##### Project
-Hardware restrictions.
-Lack of proficiency with technology chosen.
-Difficulty accessing users for research and testing.
+* Hardware restrictions.
+* Lack of proficiency with technology chosen.
+* Difficulty accessing users for research and testing.
 
 ### Options:
 ##### Opportunities 
-Networking opportunities.
-Learning opportunity.
-Opportunity to increase coding/design skills.
-Opportunity to increase interpersonal skills
+* Networking opportunities.
+* Learning opportunity.
+* Opportunity to increase coding/design skills.
+* Opportunity to increase interpersonal skills
 	
 ##### Risks
-Target audience do not cooperate with team.
-Working with the elderly (e.g. handicapped etc.).
-Time management problems.
-Mental model does not match conceptual model.
+* Target audience do not cooperate with team.
+* Working with the elderly (e.g. handicapped etc.).
+* Time management problems.
+* Mental model does not match conceptual model.
 
 ### Responses:
-The team assumes the response will be positive towards the target audience (elderly) because of existing research showing high level of technology acceptance. Furthermore, since the project aims to benefit the elderly community, the team hopes to achieve the opportunity to be tested. 
+* The team assumes the response will be positive towards the target audience (elderly) because of existing research showing high level of technology acceptance. Furthermore, since the project aims to benefit the elderly community, the team hopes to achieve the opportunity to be tested. 
 
 
 ## References
