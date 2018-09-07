@@ -21,7 +21,7 @@ These factors can be separated into two distinct categories: Subjective isolatio
 
 Research suggests that the state of social exclusion has several negative impacts. This includes cognitive impairments and bodily function decline (S. Shapiro, 2018). Furthermore,  intuitively, research also shows that negative effects on health status, health-related quality of life (HRQL) is correlated to social isolation in elderly (A. Hawton, 2018). This ultimately leads to further tendency to socially isolate oneself,  a vicious cycle of sorts.
 According to a SENIOR LIVING Blog by Jeff Anderson, existing approaches that combats social isolation include:
-Promoting sense of purpose (encouraging elderly to remain active in their hobbies and interests).
+* Promoting sense of purpose (encouraging elderly to remain active in their hobbies and interests).
 * Encourage religious seniors to maintain attendance at their places of worship (assuming that they have one).
 * Give a senior something to take care of.
 * Make adaptive technologies available (this includes the newest technology trends).
