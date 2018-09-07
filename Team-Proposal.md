@@ -36,6 +36,11 @@ In contrast, while technologies exist to aid people at risk of social isolation,
 
 However, despite studies showing the technology acceptance is relatively high on seniors and elderly this presents challenge as Chen & Chan (2014)  explain that elderly tend to prefer “old fashioned designs” or systems that had been existing relevantly during their early life time. This means that the system to be developed will aim to stimulate the individuals emotionally, therefore, would induce reactions of analysis to the individuals about their current situation, assist them with their expectations and provide intellectual stimulus in order to match with a capable emotional system on a visceral, behavioral and reflective level respectively.
 
+The Target audience had been selected based on the conjunctive description of the sources mentioned  and is presented as follows: 
+
+* **Primary :** People with Socio-demographic risk, people above 45 years old
+* **Secondary:** Human Companion | Adults | Family Members
+* **Tertiary:** Health professionals | Psychologists | Retirement Homes | Businesses 
 
 ## Plan of Work: 
 
@@ -117,6 +122,10 @@ Brief Description:  The team will submit the final prototype and do the showcase
 
 
 ## References
+
+- Ke Chen & Alan Hoi Shou Chan (2014) Gerontechnology acceptance by
+elderly Hong Kong Chinese: a senior technology acceptance model (STAM), Ergonomics, 57:5,
+635-652, DOI: 10.1080/00140139.2014.895855 retrieved from: https://doi.org/10.1080/00140139.2014.89585
 - S. Shapiro, "Social isolation in the elderly", InnovAiT: Education and inspiration for general practice, vol. 10, no. 2, pp. 121-122, 2016. Available at: http://journals.sagepub.com.ezproxy.library.uq.edu.au/doi/pdf/10.1177/17557380166 75377  
 - A. Hawton, C. Green, A. Dickens, S. Richards, R. Taylor, R. Edwards, C. Greaves and J. Campbell, "The impact of social isolation on the health status and health related quality of life of older people", Quality of Life Research, vol. 20, no. 1, pp. 57- 67, 2010. Available at: https://link-springercom.ezproxy.library.uq.edu.au/article/10.1007/s11136-010-9717-2 
 https://www.acsa.asn.au/getattachment/Publications-Submissions/Social-Isolation-and-Loneliness/1015-Social-Isolation-and-Loneliness-Paper.pdf.aspx?lang=en-AU
