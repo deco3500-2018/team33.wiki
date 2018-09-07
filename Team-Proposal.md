@@ -38,7 +38,7 @@ However, despite studies showing the technology acceptance is relatively high on
 
 The Target audience had been selected based on the conjunctive description of the sources mentioned  and is presented as follows: 
 
-* **Primary :** People with Socio-demographic risk, people above 45 years old
+* **Primary :** People with Socio-demographic risk | People above 45 years old
 * **Secondary:** Human Companion | Adults | Family Members
 * **Tertiary:** Health professionals | Psychologists | Retirement Homes | Businesses 
 
@@ -117,7 +117,7 @@ Brief Description:  The team will submit the final prototype and do the showcase
 * Time management problems.
 * Mental model does not match conceptual model.
 
-### Responses:
+#### Responses:
 * The team assumes the response will be positive towards the target audience (elderly) because of existing research showing high level of technology acceptance. Furthermore, since the project aims to benefit the elderly community, the team hopes to achieve the opportunity to be tested. 
 
 ## References
