@@ -1,4 +1,4 @@
-# Social inclusion through emotional design within the specific communities in Australia
+# Using design approaches to alleviate the risks of social inclusion within the specific communities in Australia
 
 ## Introduction
 
