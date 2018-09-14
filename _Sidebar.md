@@ -1,5 +1,7 @@
  * [Home](./Home)
   * [Proposal](./Proposal)
+    * [Proposal](./Proposal)
+
   * [README](./README)
   * [SprintPlan](./SprintPlan)
 
