@@ -1,5 +1,5 @@
   * [Home](./Home.md)
-  * [Proposal](./Proposal.md)
+  * [Proposal](./Proposal)
   * [Sprint Plan 1](./SprintPlan.md)
      * [Questionarie](./Questionarie.md)
      * [Insigths](./Interviews#1.md)
