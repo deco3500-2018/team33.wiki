@@ -1,4 +1,4 @@
-  * [Home](./Home.md)
+  * [Home](./Home)
   * [Proposal](./Proposal.md)
   * [SprintPlan](./SprintPlan.md)
     * [Interviews](./InterviewsSetOne.md)
