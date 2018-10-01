@@ -1,12 +1,9 @@
   * [Home](./Home.md)
-
   * [Proposal](./Proposal.md)
-
   * [SprintPlan1](./SprintPlan.md)
    * [Questionarie](./Questionarie.md)
    * [Insigths](./Interviews#1.md)
    * [Initial Requirements](./initialRequirement.md)
- 
   * [SprintPlan2](./SprintPlan2.md)
    * [Scenario For Testing](./scenario.md)
 
