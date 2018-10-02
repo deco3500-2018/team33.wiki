@@ -1,5 +1,5 @@
-  * [Home](./Home)
-  * [Proposal](./Proposal)
+  * [Home](./https://github.com/deco3500-2018/team33/blob/master/Home.md)
+  * [Proposal](./https://github.com/deco3500-2018/team33/blob/master/Proposal.md)
   * [SprintPlan](./SprintPlan.md)
     * [Interviews](./InterviewsSetOne.md)
     * [Questionarie](./Questionarie.md)
