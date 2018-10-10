@@ -1,5 +1,5 @@
   * [Home](./https://github.com/deco3500-2018/team33/blob/master/Home.md)
-  * [Design Process]
+  * [Design Process](./https://github.com/deco3500-2018/team33/blob/master/DesignProcess.md)
   * [Proposal](https://github.com/deco3500-2018/team33/blob/master/Proposal.md)
   * [SprintPlan](./SprintPlan.md)
     * [Interviews](./InterviewsSetOne.md)
