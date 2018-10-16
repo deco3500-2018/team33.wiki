@@ -12,4 +12,4 @@ The problem was tackled through:
 - Conducting interviews and distributing questionnaires to the target demographic related to aspects in their social life that could potentially be viewed as a socio-demographic risk which could lead to social isolation. 
 - Creating iterative prototypes based on user testing results. User testing was done through observation, TAM evaluation and heuristic evaluation.
 
-#Include a list of who did what in the project.
+# Include a list of who did what in the project.
