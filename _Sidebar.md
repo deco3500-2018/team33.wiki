@@ -7,7 +7,8 @@
     * [Initial Requirements](./initialRequirement.md)
   * [Sprint Plan 2](./SprintPlan2.md)
     * [Scenario](./scenario.md)
-    * [Questionnaire](./QuestionnaireTwo.md)  
+    * [Questionnaire](./QuestionnaireTwo.md) 
+  * [Promotional Material] 
   * [User Testing](./https://github.com/deco3500-2018/team33/blob/master/UserTesting.md)
  
 
