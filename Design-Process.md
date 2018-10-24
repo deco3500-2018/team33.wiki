@@ -14,7 +14,10 @@ After creating the prototype, we conducted user testing which consisted of heuri
 
 Initially, the limitations mainly consisted of engaging with the target audience and identifying that socio-demographic risks were present. Since people who experience socio-demographic risks were found to be seldom in public areas, it was difficult to gather enough data to from interviews/questionnaires and user testing. However, after expanding upon the target audience from people over 45 years old to include international people as well, it became much simpler to find appropriate people to gather data from due to a broader target range.
 
-#### Stage 1:
+## Stage 1:
+## Stage 2:
+## Stage 3:
+## Stage 4:
 
 # Project Management
 
