@@ -1,6 +1,18 @@
 # Promotional Material - Poster, Kickstarter Video
 # Link to the prototype
 # Problem Space
+The problem space is social isolation and the risks associated with it. The team specifically focused on the socio-demographic risks that could lead to social isolation. This includes being distant from family and friends. The initial target demographic was people over 45 years old as research showed that they were mostly likely to experience socio-demographic risks. However, upon further research, these risks were found to present in international people as well. 
+The problem space was addressed through initial domain research to better understand the domain as well as identify the target audience. Interviews and questionnaires were conducted once the target audience was identified to better understand their narrative of the problem space, social isolation. Through this, we identified several possible solutions to this problem space and did user testing and evaluations to iterate the prototypes based on feedback.  
+
 # Process
+Mobile Interaction Design and Social Software was the initial approach we used to tackle the problem. We wanted to crate an immersive social experience for our target audience. This experience was to be achieved using Virtual Reality and designed to allow those who were distant from family and friends to interact with them in real time through avatars. 
+However, after conducting questionnaires and interviews based on social habits of the target audience, it was discovered that many preferred their current form of communication. This mostly involved phone applications such as WeChat, Facetime etc. The issue was that there was few opportunities to use these applications with distant family and friends, not with the application itself.
+
+As such, we altered our idea from a communication medium through the use of virtual reality to an application that simply provides a reminder that social opportunities exist despite the socio-demographic barriers. Thus, Emotional Design and Ubiquitous Computing became our new focus to target the problem With a final idea for a possible solution decided, the team created a web based prototype for testing purposes. 
+
+After creating the prototype, we conducted user testing which consisted of heuristic evaluation and TAM evaluation. Results were gathered and used to polish and iterate the prototype.  
+
+Initially, the limitations mainly consisted of engaging with the target audience and identifying that socio-demographic risks were present. Since people who experience socio-demographic risks were found to be seldom in public areas, it was difficult to gather enough data to from interviews/questionnaires and user testing. However, after expanding upon the target audience from people over 45 years old to include international people as well, it became much simpler to find appropriate people to gather data from due to a broader target range.
+
 # Project Management
 
