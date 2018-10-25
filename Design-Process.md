@@ -18,10 +18,26 @@ Initially, the limitations mainly consisted of engaging with the target audience
 Initially, domain research was conducted to gain a better understanding of the social isolation and the risks associated with it. A potential solution was then suggested and a target audience was identified based on the research articles.
 Key finding and conclusions drawn for this stage of the process can be find in the Concept Proposal: [insert link here]
 
-### Stage 2:
+### Stage 2: Interviews/Questionnaires - Set I
+A questionnaire was prepared in order to gather more information about the social habits of the target audience as well as ask them how they feel about the potential solution involving virtual reality. The interviews were conducted with the questionnaire in South Bank, Brisbane. 
+The key findings and conclusions of this questionnaire and the rationale behind the questions can be found in the Sprint Plan 1: [Insert link here]. 
+The questionnaire and videos of the interviews can be found here: [Insert link here]
 
-### Stage 3:
-### Stage 4:
+### Stage 3: Interactive Prototype I 
+An interactive prototype (mid-fidelity) of the application, Bridging33, was created based on the results of the Interview/Questionnaires from Stage 2. This prototype was created using Unity and takes on the form of a phone application. Link to the interface and description of the functionality of this prototype can be found here: [Insert link here]
+
+### Stage 4: User Testing and Questionnaire I
+Interactive prototype I of Bridging33 was user tested along with a questionnaire. User testing was done using in South Bank, Brisbane. Link to questionnaire can be found here: 
+[Insert link here]
+
+
+### Stage 5: Interactive Prototype II
+Modifications to interactive prototype I was made according to feedback received from Stage 4. The form of the prototype is a phone application and created with HTML, CSS and PHP. Link to the interface and description of the functionality of this prototype can be found here: [Insert link here]
+
+### Stage 6: User Testing and Questionnaire II
+Interactive prototype II of Bridging33 was user tested along with a questionnaire. User testing was done using in South Bank, Brisbane. Link to questionnaire can be found here: 
+[Insert link here]
+
 
 # Project Management
 
