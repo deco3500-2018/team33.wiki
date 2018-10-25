@@ -1,3 +1,0 @@
-- Expanded target audience
-- Thinking of you.
-- New function: When the receiver gets the notification, it will show the time slot that the sender is available, then the receiver select the time slot and the communicating mode to make a meeting. 
