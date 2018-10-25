@@ -18,7 +18,7 @@ Initially, the limitations mainly consisted of engaging with the target audience
 Initially, domain research was conducted to gain a better understanding of the social isolation and the risks associated with it. A potential solution was then suggested and a target audience was identified based on the research articles.
 Key finding and conclusions drawn for this stage of the process can be find in the Concept Proposal: [insert link here]
 
-### Stage 2: Interviews/Questionnaires - Set I
+### Stage 2: Interviews/Questionnaires 
 A questionnaire was prepared in order to gather more information about the social habits of the target audience as well as ask them how they feel about the potential solution involving virtual reality. The interviews were conducted with the questionnaire in South Bank, Brisbane. 
 The key findings and conclusions of this questionnaire and the rationale behind the questions can be found in the Sprint Plan 1: [Insert link here]. 
 The questionnaire and videos of the interviews can be found here: [Insert link here]
