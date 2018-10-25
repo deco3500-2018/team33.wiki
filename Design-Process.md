@@ -14,9 +14,12 @@ After creating the prototype, we conducted user testing which consisted of heuri
 
 Initially, the limitations mainly consisted of engaging with the target audience and identifying that socio-demographic risks were present. Since people who experience socio-demographic risks were found to be seldom in public areas, it was difficult to gather enough data to from interviews/questionnaires and user testing. However, after expanding upon the target audience from people over 45 years old to include international people as well, it became much simpler to find appropriate people to gather data from due to a broader target range.
 
-### Stage 1: Domain/Problem Space research:
-![Imgur](https://i.imgur.com/CglVMaP.jpg))
+### Stage 1: Domain/Problem Space Research:
+Initially, domain research was conducted to gain a better understanding of the social isolation and the risks associated with it. A potential solution was then suggested and a target audience was identified based on the research articles.
+Key finding and conclusions drawn for this stage of the process can be find in the Concept Proposal: [insert link here]
+
 ### Stage 2:
+
 ### Stage 3:
 ### Stage 4:
 
