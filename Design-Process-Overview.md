@@ -23,21 +23,40 @@ A questionnaire was prepared in order to gather more information about the socia
 The key findings and conclusions of this questionnaire and the rationale behind the questions can be found in the Sprint Plan 1: [Insert link here]. 
 The questionnaire and videos of the interviews can be found here: [Insert link here]
 
-### Stage 3: Interactive Prototype I 
+### Stage 3: Prototype I (Interactive, mid-fidelity) 
 An interactive prototype (mid-fidelity) of the application, Bridging33, was created based on the results of the Interview/Questionnaires from Stage 2. This prototype was created using Unity and takes on the form of a phone application. Link to the interface and description of the functionality of this prototype can be found here: [Insert link here]
 
 ### Stage 4: User Testing and Questionnaire I
-Interactive prototype I of Bridging33 was user tested along with a questionnaire. User testing was done using in South Bank, Brisbane. Link to questionnaire can be found here: 
-[Insert link here]
+Interactive prototype I of Bridging33 was user tested along with a questionnaire. User testing was done using in South Bank, Brisbane. The key findings and conclusions of this questionnaire and the rationale behind the questions can be found in the Sprint Plan 2: [Insert link here]. 
+The questionnaire and videos of the interviews can be found here: [Insert link here]
 
-
-### Stage 5: Interactive Prototype II
-Modifications to interactive prototype I was made according to feedback received from Stage 4. The form of the prototype is a phone application and created with HTML, CSS and PHP. Link to the interface and description of the functionality of this prototype can be found here: [Insert link here]
+### Stage 5: Prototype II (Interactive, high-fidelity)
+Modifications to Bridging33 prototype I were made according to feedback received from Stage 4. The form of the prototype is a phone application and created with HTML, CSS and PHP. Link to the interface and description of the functionality of this prototype can be found here: [Insert link here]
 
 ### Stage 6: User Testing and Questionnaire II
-Interactive prototype II of Bridging33 was user tested along with a questionnaire. User testing was done using in South Bank, Brisbane. Link to questionnaire can be found here: 
-[Insert link here]
+Interactive prototype II of Bridging33 was user tested along with a questionnaire. User testing was done using in South Bank, Brisbane. The key findings and conclusions of this questionnaire and the rationale behind the questions can be found in the Sprint Plan 1: [Insert link here]. 
+The questionnaire and videos of the interviews can be found here: [Insert link here]
+This is the prototype used for the Showcase. 
 
+### Stage 7: Prototype III (Interactive, high-fidelity)
+Modifications to prototype II were made according to feedback from Showcase. 
 
 # Project Management
+
+## Jack Chen
+Stage 2: 
+- Created the questions for the questionnaire. 
+- Gathered and analysed responses of the participants to the questionnaire, documented in Github.
+
+Stage 3: 
+- Created the Unity prototype. This includes functionality and interface. 
+
+Stage 4: 
+- Created the questions for the questionnaire. 
+- Gathered and analysed responses of the participants to the questionnaire, documented in Github.
+
+## Ka Wang Kelvin Chung
+## Long Hin Lai
+## Hernan Isaac Ocana Flores
+
 
