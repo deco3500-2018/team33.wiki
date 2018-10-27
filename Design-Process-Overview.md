@@ -6,7 +6,7 @@ The problem space was addressed through initial domain research to better unders
 
 # Process
 
-#### Brief Summary
+### Brief Summary
 Mobile Interaction Design and Social Software was the initial approach we used to tackle the problem. We wanted to crate an immersive social experience for our target audience. This experience was to be achieved using Virtual Reality and designed to allow those who were distant from family and friends to interact with them in real time through avatars. 
 However, after conducting questionnaires and interviews based on social habits of the target audience, it was discovered that many preferred their current form of communication. This mostly involved phone applications such as WeChat, Facetime etc. The issue was that there was few opportunities to use these applications with distant family and friends, not with the application itself.
 
