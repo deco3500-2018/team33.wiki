@@ -57,8 +57,13 @@ Stage 4:
 - Created the questions for the questionnaire. 
 - Gathered and analysed responses of the participants to the questionnaire, documented in Github.
 
+Github documentation:
+- Wrote the Design Process Overview and Stages (ongoing documentation of work) for the github documentation.
+
 ## Ka Wang Kelvin Chung
+
 ## Long Hin Lai
+
 ## Hernan Isaac Ocana Flores
 
 
