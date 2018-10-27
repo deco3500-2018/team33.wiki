@@ -1,11 +1,14 @@
 ## Questionnaire
-1. How often do you communication(In any method) with your family/friends?(around how many times per week)
-2. Are you happy with the frequency of the current communication?
-3. What makes it difficult for you to communicate with your family/friends?
-4. Do you ever feel like others want to communicate with you?(Why/why not?)
-5. Would that be helpful if there is a tool that remind you your family/friends want to communicate with you?
-6. What would you suggest would be a good way to remind people their family/friends want to communicate with you?
-7. What devices are you comfortable to use?
+1. What brings you to this place today?
+2. Describe a typical day for you?
+3. How many people do you contact during a typical day?
+4. How many of those people are close friends/family?
+5. What methods communicate with your family and friends? 
+6. How often is it each time you communicate with them?
+7. How far are your family and friends living from your home place?
+8. What are barriers to communicate with your friends/ families? Different barriers?
+9. What would improve communication with your loved ones?
+10. What type of technology would you suggest that could be used for that purpose?
 
 ## Key Findings
 - Participants were content with the current applications they use to socialise such as WeChat, WhatsApp, Facetime.
