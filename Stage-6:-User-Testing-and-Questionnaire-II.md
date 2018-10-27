@@ -1,0 +1,16 @@
+## Questionnaire
+1. Was it clear as to where you had to click to interact with the prototype? If it was not, why was that and what would be more obvious to you?
+
+2. What did you think about the interface (what do you like most? What do you like least?).  What additional features would you prefer?
+
+3. If you were at home, and used our application and you saw a friend online - 
+Would you be inclined to reach out and talk to them? If yes, why would you reach out? Would it be because of the person? Or because you know they are available?      
+      
+4. Scale from 1 - 10: How likely are you to use this application in your day to day life
+      
+5. Scale from 1 - 10: How attractive do the overall interface? (Buttons, background etc.)
+
+## Key Findings
+- Participants found simple interface and functionality appealing for this sort of application.
+- Participants stated they would use the application in certain scenarios such as maintaining contact with family and friends overseas. 
+- Some preferred it to be plugin or extension of an existing social application such as WeChat due to its minimal functionality. They stated that having it as a stand alone application would be redundant.
