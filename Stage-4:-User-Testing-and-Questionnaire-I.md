@@ -1,0 +1,16 @@
+## Questionnaire
+1. Would this tool be helpful to remind people want to interact with you?
+
+2. Task flow: what do you think of the button options on home screen, interact screen and alert screen?
+
+3. Are the buttons and labels intuitive?
+
+4. What do you think of the basic UI design on each screen?
+
+5. What other functionality would you include in this application?
+
+
+## Key Findings
+- Participants would likely use this application in their daily lives provided it is available on their phones.
+- The reason participants like this application is due to its simplicity. Although functionality is limited and simple, participants were fond of the emotional aspect and sentiment this application can provide.
+- Interface design was "too bland". Suggested brighter colours for background. 
