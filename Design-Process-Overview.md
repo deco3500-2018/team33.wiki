@@ -63,6 +63,21 @@ Github documentation:
 ## Ka Wang Kelvin Chung
 
 ## Long Hin Lai
+Stage 2: 
+- Recording the audios of the interview and upload to the google drive
+
+Stage 4: 
+- Drop notes of the interview result
+
+Stage 5:
+- Designing the website interface and the layout
+
+Stage 6: 
+- Conducting interviews
+- Creating and printing the poster for the showcase
+
+Stage 7:
+- Improve the prototype according to the feedback of the showcase.
 
 ## Hernan Isaac Ocana Flores
 
