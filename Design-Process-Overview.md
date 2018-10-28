@@ -61,6 +61,26 @@ Github documentation:
 - Wrote the Design Process Overview and Stages (ongoing documentation of work) for the github documentation.
 
 ## Ka Wang Kelvin Chung
+Stage 2: 
+- Recording the video of the interview and upload to the google drive
+- Analysed one of the interview responses
+- Brain storm one new prototype idea which is documented in Github
+
+
+Stage 4: 
+- Worked on a very basic paper prototype of functionality of Interactive prototype II and tested with the Interactive prototype I.
+
+Stage 5:
+- Finish the Database and fundamental user interaction of Interactive prototype II.
+- Hosting the Interactive prototype II on a testing server.
+
+Stage 6: 
+- Conducting interviews ans explaining the prototype to interviewers.
+- Finishing most of the function in the prototype.
+
+Stage 7:
+- Improve the prototype according to the feedback of the showcase.
+
 
 ## Long Hin Lai
 Stage 2: 
