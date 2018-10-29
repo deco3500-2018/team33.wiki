@@ -1,5 +1,7 @@
-# Promotional Material - Poster, 
-Kickstarter Video
+# Promotional Material
+#### Poster
+![](https://i.imgur.com/czoZUwb.png)
+#### Kickstarter Video
 https://www.youtube.com/watch?v=Rv_-V8pH014
 # Link to the prototype
 # Problem Space
