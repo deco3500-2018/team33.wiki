@@ -101,4 +101,24 @@ Stage 7:
 
 ## Hernan Isaac Ocana Flores
 
+Stage 2: 
+- Created Interview questions and questionnaires, conducted the interviews. 
+- Analysed the data and tabulated the key findings of these
+
+Stage 3: 
+- Created the first set of initial system requirements based on the previous findings.
+
+Stage 4: 
+- Conducted the interviews of the second data gathering as well as the prototype testing. 
+- Reviewed and documented the new findings and add additional system requirements 
+
+Stage 5:
+- Performed the combination of features based on data and interpretation of features according team members. 
+
+Stage 6: 
+- Conducted interviews
+- Write, directed, and produced the film for the showcase 
+
+Stage 7:
+- Worked on Final documentation of the project 
 
