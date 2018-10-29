@@ -12,7 +12,7 @@ Once user logs in, user chooses a contact on the Contact page. That triggers a n
 ![](https://i.imgur.com/Q5H90dv.jpg)
 ![](https://i.imgur.com/GRCkqM7.jpg)
 ![](https://i.imgur.com/gAglkMQ.jpg)
-1[](https://i.imgur.com/TDjYHsg.jpg)
+![](https://i.imgur.com/TDjYHsg.jpg)
 
 Images of the prototype can be found here:
 https://imgur.com/a/6BymCv8?fbclid=IwAR0Q550MV5YwsGeHG_TuTxmHkfYhs2kWZ3T-PoKEdoSCY8UoMQu0Hstzf64
