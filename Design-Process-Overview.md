@@ -1,4 +1,6 @@
-# Promotional Material - Poster, Kickstarter Video
+# Promotional Material - Poster, 
+Kickstarter Video
+https://www.youtube.com/watch?v=Rv_-V8pH014
 # Link to the prototype
 # Problem Space
 The problem space is social isolation and the risks associated with it. The team specifically focused on the socio-demographic risks that could lead to social isolation. This includes being distant from family and friends. The initial target demographic was people over 45 years old as research showed that they were mostly likely to experience socio-demographic risks. However, upon further research, these risks were found to present in international people as well. 
