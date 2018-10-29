@@ -1,5 +1,3 @@
-![](https://image.ibb.co/gRsDSz/Screenshot_from_2018_09_07_16_14_10.png)
-
 # Problem Space Summary 
 The problem space is social isolation and the risks associated with it. The team specifically focused on the socio-demographic risks that could lead to social isolation. This includes being distant from family and friends. The initial target demographic was people over 45 years old as research showed that they were mostly likely to experience socio-demographic risks. However, upon further research, these risks were found to present in international people as well. 
 The problem space was addressed through initial domain research to better understand the domain as well as identify the target audience. Interviews and questionnaires were conducted once the target audience was identified to better understand their narrative of the problem space, social isolation. Through this, we identified several possible solutions to this problem space and did user testing and evaluations to iterate the prototypes based on feedback.  
