@@ -14,3 +14,12 @@
 - Participants were content with the current applications they use to socialise such as WeChat, WhatsApp, Facetime.
 - Participants who found it difficult to communicate with their family and friends stated the cause was not the application functionality but unable to use it. The reason they were unable to use it was due to lack of time or inconvenient due to schedule.
 - Participants were comfortable using phone to communicate and did not want to invest in virtual reality equipment. 
+
+## Feedback from Teaching Staff & Implementation Research
+
+To focus on various of approaches rather than on a sole one. -> Therefore the team made Interviews questions 
+as well as online surveys 
+
+To understand each user even if they do not fit the target audience, as it might revel traits towards people that fit under the target audience -> The team decided if the subject were described not at risk of social isolation to understand what elements lead to his situation 
+
+
