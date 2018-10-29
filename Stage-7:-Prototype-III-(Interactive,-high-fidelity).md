@@ -9,4 +9,10 @@ This prototype is made with HTML, CSS and PHP. Consists of:
 Identical to Prototype II (refer to Stage 5 of Design Process). Changes made to Interface as a result of feedback. Bright colours are chosen and cleaned up the contact page UI so the contacts are more evenly spaced. 
 
 
-[Insert images of prototype]
+![](https://i.imgur.com/RNamEZJ.jpg)
+![](https://i.imgur.com/QURqQyQ.jpg)
+![](https://i.imgur.com/83SNamr.jpg)
+![](https://i.imgur.com/mVHucqJ.jpg)
+![](https://i.imgur.com/24CsYMi.jpg)
+
+https://imgur.com/a/6BymCv8?fbclid=IwAR1y_OUZssqnzr1NF6GOIADoTqXXHXnTljR-zgKPyprqNjtkGjY6eAPx728
