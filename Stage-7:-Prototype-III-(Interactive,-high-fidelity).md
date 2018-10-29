@@ -15,4 +15,4 @@ Identical to Prototype II (refer to Stage 5 of Design Process). Changes made to 
 ![](https://i.imgur.com/mVHucqJ.jpg)
 ![](https://i.imgur.com/24CsYMi.jpg)
 
-https://imgur.com/a/6BymCv8?fbclid=IwAR1y_OUZssqnzr1NF6GOIADoTqXXHXnTljR-zgKPyprqNjtkGjY6eAPx728
+Images of the prototype can be found here: https://imgur.com/a/6BymCv8?fbclid=IwAR1y_OUZssqnzr1NF6GOIADoTqXXHXnTljR-zgKPyprqNjtkGjY6eAPx728
