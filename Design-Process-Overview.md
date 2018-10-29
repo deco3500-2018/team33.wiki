@@ -20,30 +20,30 @@ Initially, the limitations mainly consisted of engaging with the target audience
 
 ### Stage 1: Domain/Problem Space Research:
 Initially, domain research was conducted to gain a better understanding of the social isolation and the risks associated with it. A potential solution was then suggested and a target audience was identified based on the research articles.
-Key finding and conclusions drawn for this stage of the process can be find in the Concept Proposal: [insert link here]
+Key finding and conclusions drawn for this stage of the process can be find in the Concept Proposal: https://github.com/deco3500-2018/team33/wiki/Concept-Proposal
 
 ### Stage 2: Interviews/Questionnaires 
 A questionnaire was prepared in order to gather more information about the social habits of the target audience as well as ask them how they feel about the potential solution involving virtual reality. The interviews were conducted with the questionnaire in South Bank, Brisbane. 
-The key findings and conclusions of this questionnaire and the rationale behind the questions can be found in the Sprint Plan 1: [Insert link here]. 
+The key findings and conclusions of this questionnaire and the rationale behind the questions can be found here: https://github.com/deco3500-2018/team33/wiki/Stage-2:-Interviews-and-Questionnaire. 
 The questionnaire and videos of the interviews can be found here: [Insert link here]
 
 ### Stage 3: Prototype I (Interactive, mid-fidelity) 
-An interactive prototype (mid-fidelity) of the application, Bridging33, was created based on the results of the Interview/Questionnaires from Stage 2. This prototype was created using Unity and takes on the form of a phone application. Link to the interface and description of the functionality of this prototype can be found here: [Insert link here]
+An interactive prototype (mid-fidelity) of the application, Bridging33, was created based on the results of the Interview/Questionnaires from Stage 2. This prototype was created using Unity and takes on the form of a phone application. Link to the interface and description of the functionality of this prototype can be found here: https://github.com/deco3500-2018/team33/wiki/Stage-3:-Prototype-I-(Interactive,-mid-fidelity)
 
 ### Stage 4: User Testing and Questionnaire I
-Interactive prototype I of Bridging33 was user tested along with a questionnaire. User testing was done using in South Bank, Brisbane. The key findings and conclusions of this questionnaire and the rationale behind the questions can be found in the Sprint Plan 2: [Insert link here]. 
+Interactive prototype I of Bridging33 was user tested along with a questionnaire. User testing was done using in South Bank, Brisbane. The key findings and conclusions of this questionnaire and the rationale behind the questions can be found here: https://github.com/deco3500-2018/team33/wiki/Stage-4:-User-Testing-and-Questionnaire-I
 The questionnaire and videos of the interviews can be found here: [Insert link here]
 
 ### Stage 5: Prototype II (Interactive, high-fidelity)
-Modifications to Bridging33 prototype I were made according to feedback received from Stage 4. The form of the prototype is a phone application and created with HTML, CSS and PHP. Link to the interface and description of the functionality of this prototype can be found here: [Insert link here]
+Modifications to Bridging33 prototype I were made according to feedback received from Stage 4. The form of the prototype is a phone application and created with HTML, CSS and PHP. Link to the interface and description of the functionality of this prototype can be found here: https://github.com/deco3500-2018/team33/wiki/Stage-5:-Prototype-II-(Interactive,-high-fidelity)
 
 ### Stage 6: User Testing and Questionnaire II
-Interactive prototype II of Bridging33 was user tested along with a questionnaire. User testing was done using in South Bank, Brisbane. The key findings and conclusions of this questionnaire and the rationale behind the questions can be found in the Sprint Plan 1: [Insert link here]. 
+Interactive prototype II of Bridging33 was user tested along with a questionnaire. User testing was done using in South Bank, Brisbane. The key findings and conclusions of this questionnaire and the rationale behind the questions can be found here: https://github.com/deco3500-2018/team33/wiki/Stage-6:-User-Testing-and-Questionnaire-II
 The questionnaire and videos of the interviews can be found here: [Insert link here]
 This is the prototype used for the Showcase. 
 
 ### Stage 7: Prototype III (Interactive, high-fidelity)
-Modifications to prototype II were made according to feedback from Showcase. 
+Modifications to prototype II were made according to feedback from Showcase. Link to the interface and description of the functionality of this prototype can be found here: https://github.com/deco3500-2018/team33/wiki/Stage-7:-Prototype-III-(Interactive,-high-fidelity)
 
 # Project Management
 
