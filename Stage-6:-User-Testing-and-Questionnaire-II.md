@@ -22,6 +22,7 @@ Think on location in which the action can be triggered a suite in their homes wh
 Change target demographic to also minorities
 
 **Research Implementation**
+
 The team created the questionnaire to check the utilization of this application. Making different from other reminder applications is that this, also allow to enable communication through showing availability status, connecting people that are registered in the phone. Team broad the target audience to include minorities such as international students and their families living overseas.  
 
 
