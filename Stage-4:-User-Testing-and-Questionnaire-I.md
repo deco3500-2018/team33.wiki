@@ -15,4 +15,6 @@
 - The reason participants like this application is due to its simplicity. Although functionality is limited and simple, participants were fond of the emotional aspect and sentiment this application can provide.
 - Interface design was "too bland". Suggested brighter colours for background. 
 ##  Feedback from teaching staff  and implementation research
-To understand how long relationship are forming maintained an the method for achieving these **-->>** The team focused on how people communicated, however after this stage the team realized that communication utilization was not an issue but rather to be able to utilize communication effectively according to time.
+To understand how long relationship are forming maintained an the method for achieving these 
+**Implementation** 
+The team focused on how people communicated, however after this stage the team realized that communication utilization was not an issue but rather to be able to utilize communication effectively according to time.
