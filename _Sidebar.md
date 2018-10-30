@@ -1,6 +1,6 @@
 * Home
- * [Team33](https://github.com/deco3500-2018/team33/wiki)
- * [README.md](https://github.com/deco3500-2018/team33/blob/master/README.md)
+  * [Team33](https://github.com/deco3500-2018/team33/wiki)
+  * [README.md](https://github.com/deco3500-2018/team33/blob/master/README.md)
 
 
 ## Ongoing Documentation of Work
