@@ -1,8 +1,11 @@
-# Home
+## Home
 #### [Team33](https://github.com/deco3500-2018/team33/wiki)
-#### [Ongoing Documentation of Work](https://github.com/deco3500-2018/team33/wiki/Ongoing-documentation-of-work)
+#### [README.md](https://github.com/deco3500-2018/team33/blob/master/README.md)
 
-# Design Process
+
+## [Ongoing Documentation of Work](https://github.com/deco3500-2018/team33/wiki/Ongoing-documentation-of-work)
+
+## Design Process
 #### [Overview](https://github.com/deco3500-2018/team33/wiki/Design-Process-Overview)
 #### [Concept Proposal](https://github.com/deco3500-2018/team33/wiki/Concept-Proposal)
 #### [Stage 2](https://github.com/deco3500-2018/team33/wiki/Stage-2:-Interviews-and-Questionnaire)
@@ -12,7 +15,7 @@
 #### [Stage 6](https://github.com/deco3500-2018/team33/wiki/Stage-6:-User-Testing-and-Questionnaire-II)
 #### [Stage 7](https://github.com/deco3500-2018/team33/wiki/Stage-7:-Prototype-III-(Interactive,-high-fidelity))
 
-# Promotional Material
+## Promotional Material
 #### [Poster and Kickstarter Video](https://github.com/deco3500-2018/team33/wiki/Ongoing-documentation-of-work)
 
 ***
