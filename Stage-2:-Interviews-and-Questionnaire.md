@@ -25,5 +25,5 @@ To understand each user even if they do not fit the target audience, as it might
 Therefore the team made Interviews questions as well as online surveys 
 The team decided if the subject were described not at risk of social isolation to understand what elements lead to his situation 
 
-Target Audience
-![Target Audience](https://imgur.com/mW7m9AA)
+Target Audience:
+![Imgur](https://i.imgur.com/mW7m9AA.png)
