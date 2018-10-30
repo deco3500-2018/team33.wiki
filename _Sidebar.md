@@ -21,6 +21,10 @@
  * [Analysis #1](./InterviewsSetOne.md)
  * [Analysis #2](./InterviewsSetTwo.md)
 
+## Prototype
+  * [Prototype 1](https://github.com/deco3500-2018/team33/wiki/Stage-3:-Prototype-I-(Interactive,-mid-fidelity))
+  * [Prototype 2](https://github.com/deco3500-2018/team33/wiki/Stage-5:-Prototype-II-(Interactive,-high-fidelity))
+  * [Prototype 3](https://s4412579-bridging33.uqcloud.net/?fbclid=IwAR3ATSuWOZVCcAoHhcunQJEMNS-LZ_MejVNOIp83_SmV0muwsPgIm4u5VlU)
 
 ## Promotional Material
   * [Poster and Kickstarter Video](https://github.com/deco3500-2018/team33/wiki/Ongoing-documentation-of-work)
