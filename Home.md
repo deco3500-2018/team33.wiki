@@ -2,9 +2,9 @@
 
 ![Imgur](https://i.imgur.com/iyZ5JuD.jpg)
 
-## Introduction
+# Introduction
 
-# Team33 Members 
+## Team33 Members 
 
 | First Names  | Last Names  | User         | 
 | ----------- |  --------   | ------------  |
