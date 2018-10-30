@@ -9,7 +9,7 @@ This made iterations possible with the proper refinement of ideas, and prototype
 The Index of Raw data is contained in the repository of code and its includes rationales and choices, made key insights and work planification. On the Design Stages are presented the key core insight of these, the main points of  _The_ _Index_ _of_ _Raw_ _data_ and presented with feedback interventions. 
 
 > ###  All these work progress done in each stage of the Design Process can be found on: `
-* [To do list](https://github.com/deco3500-2018/team33/projects/1)
+* [Sprint Planification](https://github.com/deco3500-2018/team33/projects/1)
 * [Index of Raw Data](https://github.com/deco3500-2018/team33/blob/master/README.md)
 * [Stage 2: Interviews and Questionnaire](https://github.com/deco3500-2018/team33/wiki/Stage-2:-Interviews-and-Questionnaire)
 * [ Stage 3: Prototype I (Interactive, mid fidelity)](https://github.com/deco3500-2018/team33/wiki/Stage-3:-Prototype-I-(Interactive,-mid-fidelity))
@@ -17,6 +17,7 @@ The Index of Raw data is contained in the repository of code and its includes ra
 * [ Editing Stage 5: Prototype II (Interactive, high fidelity)](https://github.com/deco3500-2018/team33/wiki/Stage-5:-Prototype-II-(Interactive,-high-fidelity))
 * [Stage 6: User Testing and Questionnaire II](https://github.com/deco3500-2018/team33/wiki/Stage-6:-User-Testing-and-Questionnaire-II)
 * [Stage 7: Prototype III (Interactive, high fidelity)](https://github.com/deco3500-2018/team33/wiki/Stage-7:-Prototype-III-(Interactive,-high-fidelity))
+* [Consent Forms ](https://drive.google.com/file/d/1Gp1RYm-YDAMdRd3Omi236Gk9b2KXC_O3/view?usp=sharing)
 
 ## Promotional Material
 ### Kickstarter Video
