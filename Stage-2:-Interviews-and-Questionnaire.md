@@ -30,6 +30,7 @@ The team decided if the subject were described not at risk of social isolation t
 
 ![Imgur](https://i.imgur.com/mW7m9AA.png)
 
-**Screen of the Prototype Interaction**
+**Insertion through target audience**
 
+![Imgur](https://i.imgur.com/PGIfYhL.png)
 ![Imgur](https://i.imgur.com/PGIfYhL.png)
