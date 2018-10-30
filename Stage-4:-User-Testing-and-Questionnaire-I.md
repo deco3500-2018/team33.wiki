@@ -18,3 +18,6 @@
 To understand how long relationship are forming maintained an the method for achieving these 
 **Implementation** 
 The team focused on how people communicated, however after this stage the team realized that communication utilization was not an issue but rather to be able to utilize communication effectively according to time.
+
+## Testing of prototype with target Audience
+![Imgur](https://i.imgur.com/9P6WPFr.png)
