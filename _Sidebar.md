@@ -18,7 +18,8 @@
 
 ## Ongoing Documentation of Work
  * [Raw data](https://drive.google.com/open?id=15ZJ4SYDaNL8g0iIjc4XvTXA97B0Gmej0)
- *  [Analysis](https://drive.google.com/open?id=15ZJ4SYDaNL8g0iIjc4XvTXA97B0Gmej0)
+ * [Analysis #1](./InterviewsSetOne.md)
+ * [Analysis #2](./InterviewsSetTwo.md)
 
 
 ## Promotional Material
