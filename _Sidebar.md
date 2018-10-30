@@ -17,9 +17,10 @@
 
 
 ## Ongoing Documentation of Work
- * [Raw data](https://drive.google.com/open?id=15ZJ4SYDaNL8g0iIjc4XvTXA97B0Gmej0)
- * [Analysis #1](https://github.com/deco3500-2018/team33/blob/master/InterviewsSetOne.md)
- * [Analysis #2](https://github.com/deco3500-2018/team33/blob/master/InterviewsSetTwo.md)
+ * [Raw data #1](https://drive.google.com/drive/folders/1t2s0lVc0jbZOBJuC_3dFCBXnycSVVm6J)
+   * [Analysis #1](https://github.com/deco3500-2018/team33/blob/master/InterviewsSetOne.md)
+ * [Raw data #2](https://drive.google.com/drive/folders/1-00feQVeGxg7ZSZld7goNRC0hsx9a1-w) 
+   * [Analysis #2](https://github.com/deco3500-2018/team33/blob/master/InterviewsSetTwo.md)
 
 ## Prototype
   * [Prototype 1](https://github.com/deco3500-2018/team33/wiki/Stage-3:-Prototype-I-(Interactive,-mid-fidelity))
