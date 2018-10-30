@@ -33,4 +33,4 @@ The team decided if the subject were described not at risk of social isolation t
 **Insertion through target audience**
 
 ![Imgur](https://i.imgur.com/PGIfYhL.png)
-![Imgur](https://i.imgur.com/PGIfYhL.png)
+![Imgur](https://i.imgur.com/37Ua2kD.png)
