@@ -21,6 +21,9 @@
    * [Analysis #1](https://github.com/deco3500-2018/team33/blob/master/InterviewsSetOne.md)
  * [Raw data #2](https://drive.google.com/drive/folders/1-00feQVeGxg7ZSZld7goNRC0hsx9a1-w) 
    * [Analysis #2](https://github.com/deco3500-2018/team33/blob/master/InterviewsSetTwo.md)
+ * [Initial System Requirements](https://github.com/deco3500-2018/team33/blob/master/initialRequirement.md)
+ * [Iterated System Requirements](https://github.com/deco3500-2018/team33/blob/master/SystemRequirements.md)
+ * [Consent Forms](https://drive.google.com/file/d/1Gp1RYm-YDAMdRd3Omi236Gk9b2KXC_O3/view)
 
 ## Prototype
   * [Prototype 1](https://github.com/deco3500-2018/team33/wiki/Stage-3:-Prototype-I-(Interactive,-mid-fidelity))
