@@ -4,6 +4,7 @@
 #### Kickstarter Video
 https://www.youtube.com/watch?v=Rv_-V8pH014
 # Link to the prototype
+https://s4412579-bridging33.uqcloud.net/
 # Problem Space
 The problem space is social isolation and the risks associated with it. The team specifically focused on the socio-demographic risks that could lead to social isolation. This includes being distant from family and friends. The initial target demographic was people over 45 years old as research showed that they were mostly likely to experience socio-demographic risks. However, upon further research, these risks were found to present in international people as well. 
 The problem space was addressed through initial domain research to better understand the domain as well as identify the target audience. Interviews and questionnaires were conducted once the target audience was identified to better understand their narrative of the problem space, social isolation. Through this, we identified several possible solutions to this problem space and did user testing and evaluations to iterate the prototypes based on feedback.  
@@ -27,21 +28,21 @@ Key finding and conclusions drawn for this stage of the process can be find in t
 ### Stage 2: Interviews/Questionnaires 
 A questionnaire was prepared in order to gather more information about the social habits of the target audience as well as ask them how they feel about the potential solution involving virtual reality. The interviews were conducted with the questionnaire in South Bank, Brisbane. 
 The key findings and conclusions of this questionnaire and the rationale behind the questions can be found here: https://github.com/deco3500-2018/team33/wiki/Stage-2:-Interviews-and-Questionnaire. 
-The questionnaire and videos of the interviews can be found here: [Insert link here]
+The questionnaire and videos of the interviews can be found here: https://drive.google.com/drive/folders/1t2s0lVc0jbZOBJuC_3dFCBXnycSVVm6J
 
 ### Stage 3: Prototype I (Interactive, mid-fidelity) 
 An interactive prototype (mid-fidelity) of the application, Bridging33, was created based on the results of the Interview/Questionnaires from Stage 2. This prototype was created using Unity and takes on the form of a phone application. Link to the interface and description of the functionality of this prototype can be found here: https://github.com/deco3500-2018/team33/wiki/Stage-3:-Prototype-I-(Interactive,-mid-fidelity)
 
 ### Stage 4: User Testing and Questionnaire I
 Interactive prototype I of Bridging33 was user tested along with a questionnaire. User testing was done using in South Bank, Brisbane. The key findings and conclusions of this questionnaire and the rationale behind the questions can be found here: https://github.com/deco3500-2018/team33/wiki/Stage-4:-User-Testing-and-Questionnaire-I
-The questionnaire and videos of the interviews can be found here: [Insert link here]
+The questionnaire and videos of the interviews can be found here: https://drive.google.com/drive/folders/1-00feQVeGxg7ZSZld7goNRC0hsx9a1-w
 
 ### Stage 5: Prototype II (Interactive, high-fidelity)
 Modifications to Bridging33 prototype I were made according to feedback received from Stage 4. The form of the prototype is a phone application and created with HTML, CSS and PHP. Link to the interface and description of the functionality of this prototype can be found here: https://github.com/deco3500-2018/team33/wiki/Stage-5:-Prototype-II-(Interactive,-high-fidelity)
 
 ### Stage 6: User Testing and Questionnaire II
 Interactive prototype II of Bridging33 was user tested along with a questionnaire. User testing was done using in South Bank, Brisbane. The key findings and conclusions of this questionnaire and the rationale behind the questions can be found here: https://github.com/deco3500-2018/team33/wiki/Stage-6:-User-Testing-and-Questionnaire-II
-The questionnaire and videos of the interviews can be found here: [Insert link here]
+The questionnaire and videos of the interviews can be found here: https://drive.google.com/drive/folders/1-00feQVeGxg7ZSZld7goNRC0hsx9a1-w
 This is the prototype used for the Showcase. 
 
 ### Stage 7: Prototype III (Interactive, high-fidelity)
@@ -70,9 +71,6 @@ Stage 2:
 - Analysed one of the interview responses
 - Brain storm one new prototype idea which is documented in Github
 
-
-Stage 4: 
-- Worked on a very basic paper prototype of functionality of Interactive prototype II and tested with the Interactive prototype I.
 
 Stage 5:
 - Finish the Database and fundamental user interaction of Interactive prototype II.
@@ -116,13 +114,8 @@ Stage 4:
 - Conducted the interviews of the second data gathering as well as the prototype testing. 
 - Reviewed and documented the new findings and add additional system requirements 
 
-Stage 5:
-- Performed the combination of features based on data and interpretation of features according team members. 
-
-Stage 6: 
-- Conducted interviews
-- Write, directed, and produced the film for the showcase 
 
 Stage 7:
+- Write, directed, and produced the KickStarter for the showcase 
 - Worked on Final documentation of the project 
 
