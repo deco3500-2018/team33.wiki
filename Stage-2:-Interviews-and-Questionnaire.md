@@ -27,4 +27,9 @@ Therefore the team made Interviews questions as well as online surveys
 The team decided if the subject were described not at risk of social isolation to understand what elements lead to his situation 
 
 ## Target Audience
+
 ![Imgur](https://i.imgur.com/mW7m9AA.png)
+
+**Screen of the Prototype Interaction**
+
+![Imgur](https://i.imgur.com/PGIfYhL.png)
