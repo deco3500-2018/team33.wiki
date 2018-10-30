@@ -9,7 +9,7 @@ This made iterations possible with the proper refinement of ideas, and prototype
 The Index of Raw data is contained in the repository of code and its includes rationales and choices, made key insights and work planification. On the Design Stages are presented the key core insight of these, the main points of  _The Index of Raw data _ and presented with feedback interventions. 
 
 > ###  All these work process can be found on: `
-
+* [Planificaiton of Sprint Work](https://github.com/deco3500-2018/team33/projects/1)
 * [Index of Ongoing Work & Raw Data](https://github.com/deco3500-2018/team33/edit/master/README.md)
 * [Stage 2: Interviews and Questionnaire](https://github.com/deco3500-2018/team33/wiki/Stage-2:-Interviews-and-Questionnaire)
 * [ Stage 3: Prototype I (Interactive, mid fidelity)](https://github.com/deco3500-2018/team33/wiki/Stage-3:-Prototype-I-(Interactive,-mid-fidelity))
