@@ -6,7 +6,7 @@ For the creation of the application **Bridging 33** the design team had collecti
 * User Feedback
  
 This made iterations possible with the proper refinement of ideas, and prototype features that the team brainstormed during the implementation of the final prototype. and documentation of this.
-The Index of Raw data is contained in the repository of code and its includes rationales and choices, made key insights and work planification. On the Design Stages are presented the key core insight of these, the main points of  _The_ _Index_ _of_ _Raw_ _data _ and presented with feedback interventions. 
+The Index of Raw data is contained in the repository of code and its includes rationales and choices, made key insights and work planification. On the Design Stages are presented the key core insight of these, the main points of  _The_ _Index_ _of_ _Raw_ _data_ and presented with feedback interventions. 
 
 > ###  All these work process can be found on: `
 * [Planificaiton of Sprint Work](https://github.com/deco3500-2018/team33/projects/1)
