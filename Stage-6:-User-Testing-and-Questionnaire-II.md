@@ -28,4 +28,6 @@ Change target demographic to also minorities
 
 The team created the questionnaire to check the utilization of this application. What makes this different from other reminder applications is that this also allow to enable communication through showing availability status. Furthermore, it connects people that are registered on the user's personal phone. 
 
- 
+**User Testing of Final Prototype**
+![Imgur](https://i.imgur.com/qr7lYll.png)
+![Imgur](https://i.imgur.com/j52je4T.png)
