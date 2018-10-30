@@ -18,8 +18,8 @@
 
 ## Ongoing Documentation of Work
  * [Raw data](https://drive.google.com/open?id=15ZJ4SYDaNL8g0iIjc4XvTXA97B0Gmej0)
- * [Analysis #1](./InterviewsSetOne.md)
- * [Analysis #2](./InterviewsSetTwo.md)
+ * [Analysis #1](https://github.com/deco3500-2018/team33/blob/master/InterviewsSetOne.md)
+ * [Analysis #2](https://github.com/deco3500-2018/team33/blob/master/InterviewsSetTwo.md)
 
 ## Prototype
   * [Prototype 1](https://github.com/deco3500-2018/team33/wiki/Stage-3:-Prototype-I-(Interactive,-mid-fidelity))
