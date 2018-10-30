@@ -56,14 +56,14 @@ Stage 2:
 - Gathered and analysed responses of the participants to the questionnaire, documented in Github.
 
 Stage 3: 
-- Created the Unity prototype. This includes functionality and interface. 
+- Created the Unity prototype. This includes functionality and interface UI. 
 
 Stage 4: 
 - Created the questions for the questionnaire. 
 - Gathered and analysed responses of the participants to the questionnaire, documented in Github.
 
 Github documentation:
-- Wrote the Design Process Overview and Stages (ongoing documentation of work) for the github documentation.
+- Wrote the Design Process Overview, Stages (ongoing documentation of work) for the github documentation, README.md.
 
 ## Ka Wang Kelvin Chung
 Stage 2: 
@@ -103,12 +103,11 @@ Stage 7:
 
 ## Hernan Isaac Ocana Flores
 
-Stage 2: 
-- Created Interview questions and questionnaires, conducted the interviews. 
+Stage 2:
 - Analysed the data and tabulated the key findings of these
 
 Stage 3: 
-- Created the first set of initial system requirements based on the previous findings.
+- Created the first set of initial system requirements for prototype based on the findings from Stage 2.
 
 Stage 4: 
 - Conducted the interviews of the second data gathering as well as the prototype testing. 
