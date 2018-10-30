@@ -8,10 +8,11 @@
 7. How far are your family and friends living from your home place?
 8. What are barriers to communicate with your friends/ families? Different barriers?
 9. What would improve communication with your loved ones?
-10. What type of technology would you suggest that could be used for that purpose?
+10. What type of technology would you suggest that could be used for that purpose? Would virtual reality be suitable?
 
 ## Key Findings
 - Participants were content with the current applications they use to socialise such as WeChat, WhatsApp, Facetime.
+- Many were not willing to purchase virtual reality equipment nor use virtual reality as a means to communicate with family and friends.
 - Participants who found it difficult to communicate with their family and friends stated the cause was not the application functionality but unable to use it. The reason they were unable to use it was due to lack of time or inconvenient due to schedule.
 - Participants were comfortable using phone to communicate and did not want to invest in virtual reality equipment. 
 
