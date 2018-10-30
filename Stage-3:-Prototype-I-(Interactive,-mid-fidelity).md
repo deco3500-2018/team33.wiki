@@ -1,5 +1,5 @@
 This prototype is made with Unity. Consists of:
-- Contact page: Contains user's contacts. 
+- Contact page: Contains user's contacts. Under each contact, it provides the number of days the user has not interacted with the contact.
 - Alert page: Alerts the user when notification is received.
 
 ## Functionality:
