@@ -10,7 +10,7 @@ The Index of Raw data is contained in the repository of code and its includes ra
 
 > ###  All these work progress done in each stage of the Design Process can be found on: 
 * [Sprint Planification](https://github.com/deco3500-2018/team33/projects/1)
-* [Index of Data Documentation](https://github.com/deco3500-2018/team33/blob/master/README.md#index-of-index-of-data--work-documentation)
+* [Index of Data Documentation](https://github.com/deco3500-2018/team33/blob/master/README.md#index-of-data--work-documentation)
 * [Stage 2: Interviews and Questionnaire](https://github.com/deco3500-2018/team33/wiki/Stage-2:-Interviews-and-Questionnaire)
 * [ Stage 3: Prototype I (Interactive, mid fidelity)](https://github.com/deco3500-2018/team33/wiki/Stage-3:-Prototype-I-(Interactive,-mid-fidelity))
 * [Stage 4: User Testing and Questionnaire I](https://github.com/deco3500-2018/team33/wiki/Stage-4:-User-Testing-and-Questionnaire-I)
