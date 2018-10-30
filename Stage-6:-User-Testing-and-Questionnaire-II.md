@@ -19,6 +19,7 @@ Would you be inclined to reach out and talk to them? If yes, why would you reach
 ## Feedback and Research Implementation
 
 **Feedback**
+
 More research to expand target audience. The factors of the system not only about individuals. eg: How why, would use you this app. 
 Think on location in which the action can be triggered a suite in their homes where it signals when they are available to the other person. This can take the form of a light or something similar.
 Change target demographic to also minorities
