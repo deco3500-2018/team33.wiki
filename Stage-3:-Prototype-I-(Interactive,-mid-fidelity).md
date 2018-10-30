@@ -7,4 +7,4 @@ User chooses a contact on the Contact page. That triggers a notification to be s
 
 **Screen of the Prototype Interaction**
 
-[Imgur](https://i.imgur.com/0RI6BIo.png)
+![Imgur](https://i.imgur.com/0RI6BIo.png)
