@@ -14,16 +14,17 @@ Would you be inclined to reach out and talk to them? If yes, why would you reach
 - Participants found simple interface and functionality appealing for this sort of application.
 - Participants stated they would use the application in certain scenarios such as maintaining contact with family and friends overseas. 
 - Some preferred it to be plugin or extension of an existing social application such as WeChat due to its minimal functionality. They stated that having it as a stand alone application would be redundant.
+- Team broadened the target audience to international students due to this user testing session because it was found that international students had the same sort of symptoms as the initial target audience (people over 45). Many of them were inclined to use the reminder application because it allows them quick interaction with friends and family overseas.
 
 ## Feedback and Research Implementation
 
-Research for target audience, Master thesis, the factors of the system not only about individuals. eg: How why, would use this app. difference between a simple reminder
+**Feedback**
+More research to expand target audience. The factors of the system not only about individuals. eg: How why, would use you this app. 
 Think on location in which the action can be triggered a suite in their homes where it signals when they are available to the other person. This can take the form of a light or something similar.
 Change target demographic to also minorities
 
 **Research Implementation**
 
-The team created the questionnaire to check the utilization of this application. Making different from other reminder applications is that this, also allow to enable communication through showing availability status, connecting people that are registered in the phone. Team broad the target audience to include minorities such as international students and their families living overseas.  
-
+The team created the questionnaire to check the utilization of this application. What makes this different from other reminder applications is that this also allow to enable communication through showing availability status. Furthermore, it connects people that are registered on the user's personal phone. 
 
  
