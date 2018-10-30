@@ -1,6 +1,6 @@
 # Home
 #### [Home](https://github.com/deco3500-2018/team33/wiki)
-#### [Ongoing Documentation of Work] (https://github.com/deco3500-2018/team33/wiki/Ongoing-documentation-of-work)
+#### [Ongoing Documentation of Work](https://github.com/deco3500-2018/team33/wiki/Ongoing-documentation-of-work)
 
 # Design Process
 #### [Overview](https://github.com/deco3500-2018/team33/wiki/Design-Process-Overview)
