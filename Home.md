@@ -4,12 +4,14 @@
 
 ## Introduction
 
-Hi there, we are Team33. This team consists of 4 members:
-Jack Chen (s4439599) 
-Long Hin Lai
-Ka Wang Kelvin Chung
-Hernan Isaac Ocana Flores
+# Team33 Members 
 
+| First Names  | Last Names  | User         | 
+| ----------- |  --------   | ------------  |
+|Hernan Isaac | Ocana Flores| thegodfatherv |
+| Jack        | Chen        | uekiai        |
+|Ka Wang Kelvin|Chung       |kelvincys      |
+|Long Hin      |Lai         |lai5598         |
 
 ## Our application - Bridging33
 
