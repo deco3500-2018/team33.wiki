@@ -9,6 +9,8 @@
 
 5. What other functionality would you include in this application?
 
+* Scenario for use found here: https://github.com/deco3500-2018/team33/blob/master/scenario.md
+
 
 ## Key Findings
 - Participants would likely use this application in their daily lives provided it is available on their phones.
