@@ -18,9 +18,11 @@
 - Suggested more work on interface design, perhaps include main menu sidebar on each page for ease of access. 
 
 **Feedback from Stand up**
+
 Gather information to understand how relationships are maintained in depth, and what forms of communication is used. This can be done through interviews in State Library in Brisbane City.  
 
-**Implementation of feedback** 
+**Implementation of feedback**
+ 
 The team focused on how people communicated. Through this, the team realized that mode of communication  was not an issue but rather to be able to utilize the mode communication effectively with barriers such as time and distance among many other factors.
 
 ## Testing of prototype with target Audience
