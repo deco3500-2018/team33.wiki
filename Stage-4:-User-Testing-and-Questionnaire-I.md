@@ -16,10 +16,10 @@
 - Participants would likely use this application in their daily lives provided it is available on their phones.
 - The reason participants like this application is due to its simplicity. Although functionality is limited and simple, participants were fond of the emotional aspect and sentiment this application can provide.
 - Suggested more work on interface design, perhaps include main menu sidebar on each page for ease of access. 
-##  Feedback from Stand up
+**Feedback from Stand up**
 Gather information to understand how relationships are maintained in depth, and what forms of communication is used. This can be done through interviews in State Library in Brisbane City.  
 **Implementation of feedback** 
-The team focused on how people communicated, however after this stage the team realized that communication utilization was not an issue but rather to be able to utilize communication effectively according to time and distance among many other factors.
+The team focused on how people communicated. Through this, the team realized that mode of communication  was not an issue but rather to be able to utilize the mode communication effectively with barriers such as time and distance among many other factors.
 
 ## Testing of prototype with target Audience
 ![Imgur](https://i.imgur.com/9P6WPFr.png)
