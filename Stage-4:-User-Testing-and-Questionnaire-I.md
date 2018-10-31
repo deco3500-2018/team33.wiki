@@ -15,7 +15,7 @@
 ## Key Findings
 - Participants would likely use this application in their daily lives provided it is available on their phones.
 - The reason participants like this application is due to its simplicity. Although functionality is limited and simple, participants were fond of the emotional aspect and sentiment this application can provide.
-- Interface design was "too bland". Suggested brighter colours for background. 
+- Suggested more work on interface design, perhaps include main menu sidebar on each page for ease of access. 
 ##  Feedback from teaching staff  and implementation research
 Gather information to understand how relationships are maintained in depth, and what forms of communication is used. This can be done through interviews in State Library in Brisbane City.  
 **Implementation** 
